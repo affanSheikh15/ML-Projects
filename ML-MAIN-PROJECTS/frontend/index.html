@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelancer Reliability Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Freelancer Reliability Prediction 🚀</h1>
+    <form id="predictForm">
+      
+      <label>Timeliness Score</label>
+      <input type="number" step="0.01" name="timeliness_score" required>
+
+      <label>Quality Score</label>
+      <input type="number" step="0.01" name="quality_score" required>
+
+      <label>Skill Count</label>
+      <input type="number" name="skill_count" required>
+
+      <label>Success Ratio (Normalized)</label>
+      <input type="number" step="0.01" name="success_ratio_norm" required>
+
+      <label>Budget (USD)</label>
+      <input type="number" step="0.01" name="budget_usd" required>
+
+      <label>Client Rating</label>
+      <input type="number" step="0.1" min="1" max="5" name="client_rating" required>
+
+      <label>Project Category</label>
+      <select name="project_category" required>
+        <option value="">-- Select Category --</option>
+        <option value="Automation">Automation</option>
+        <option value="Ecommerce">Ecommerce</option>
+        <option value="WordPress">WordPress</option>
+        <option value="DevOps">DevOps</option>
+        <option value="Design">Design</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Mobile App">Mobile App</option>
+      </select>
+
+      <button type="submit">Generate Prediction</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

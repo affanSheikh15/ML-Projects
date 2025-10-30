@@ -1,0 +1,1001 @@
+freelancer_id,name,country,skills,hourly_rate,response_time_hrs,total_projects,on_time_delivery,avg_rating,revisions_avg,success_ratio,reliability_index,reliability_label
+1,freelancer_1,Philippines,"WordPress, PowerBI, Data Science",5.0,0.39,107,0.914,4.02,3.34,0.669,0.795,1
+2,freelancer_2,Pakistan,"JavaScript, Python, Mobile, Seaborn",11.54,0.2,93,0.726,4.29,1.19,0.609,0.802,0
+3,freelancer_3,Pakistan,"PowerBI, Mobile, React, Pandas",27.44,2.33,45,0.941,3.88,0.17,0.733,0.853,1
+4,freelancer_4,Philippines,"Python, iOS, HTML/CSS",17.61,0.94,31,0.3,3.88,1.29,0.247,0.606,0
+5,freelancer_5,USA,"PHP, WordPress",9.52,2.95,96,0.9,4.66,0.18,0.994,0.924,1
+6,freelancer_6,India,"PHP, Machine Learning, DevOps",14.65,4.06,176,0.98,4.09,0.12,0.753,0.891,1
+7,freelancer_7,India,"Flask, Android",21.82,1.89,43,0.763,3.91,1.76,0.629,0.762,1
+8,freelancer_8,India,"HTML/CSS, Pandas",16.93,0.49,97,0.822,3.94,1.2,0.56,0.797,1
+9,freelancer_9,Philippines,"Graphic Design, Matplotlib, Node.js, React",12.59,2.03,162,0.89,4.24,0.31,0.686,0.872,1
+10,freelancer_10,Pakistan,"PHP, SQL",36.0,2.79,177,0.703,5.0,0.36,0.554,0.889,1
+11,freelancer_11,Philippines,"React, Data Science, Matplotlib, UI/UX",34.25,0.2,149,0.636,3.65,0.62,0.416,0.712,0
+12,freelancer_12,Philippines,"AWS, PowerBI, Flask, Android",24.2,0.2,180,0.504,5.0,0.88,0.49,0.809,1
+13,freelancer_13,Bangladesh,"NumPy, PowerBI",11.66,6.9,85,0.945,3.72,0.38,0.742,0.832,1
+14,freelancer_14,Pakistan,"Python, PHP, Machine Learning",19.0,2.82,116,0.721,4.77,1.59,0.702,0.845,1
+15,freelancer_15,Bangladesh,"Graphic Design, AWS, PowerBI, NumPy",29.23,7.36,149,0.819,4.08,1.43,0.61,0.807,0
+16,freelancer_16,UK,"Machine Learning, iOS, Seaborn, NumPy",24.79,0.2,60,0.3,3.88,0.7,0.215,0.618,0
+17,freelancer_17,Pakistan,"Matplotlib, Azure, Graphic Design",5.0,4.2,126,0.727,4.22,1.35,0.601,0.792,1
+18,freelancer_18,Pakistan,"AWS, Matplotlib, Django",16.12,1.91,90,0.579,3.96,1.42,0.44,0.71,1
+19,freelancer_19,Pakistan,"Azure, NumPy, Flask",21.87,9.84,16,0.831,4.02,2.41,0.678,0.785,0
+20,freelancer_20,India,"Machine Learning, React",12.48,0.5,130,0.469,4.9,1.57,0.468,0.772,0
+21,freelancer_21,India,"React, WordPress",34.25,0.2,117,0.745,4.39,1.26,0.635,0.819,1
+22,freelancer_22,Bangladesh,"Pandas, iOS",24.31,1.41,142,0.514,3.24,2.72,0.338,0.582,0
+23,freelancer_23,Bangladesh,"Graphic Design, HTML/CSS",6.64,3.67,83,0.726,4.01,1.41,0.579,0.767,0
+24,freelancer_24,Pakistan,"React, Flask, PHP, AWS",25.15,1.31,105,0.923,4.68,1.65,0.939,0.905,1
+25,freelancer_25,Bangladesh,"SQL, Azure, Data Science",22.62,1.21,76,0.451,3.28,0.36,0.276,0.611,0
+26,freelancer_26,India,"Android, Python, Flask",12.53,1.74,127,0.655,4.5,3.46,0.601,0.755,0
+27,freelancer_27,Philippines,"DevOps, Pandas, SQL",35.06,1.38,175,0.766,4.35,1.64,0.705,0.814,1
+28,freelancer_28,Philippines,"Azure, JavaScript",13.45,1.5,39,0.984,4.96,2.47,0.823,0.941,1
+29,freelancer_29,Philippines,"Node.js, WordPress, Azure",40.56,0.2,75,0.721,3.96,1.06,0.492,0.767,1
+30,freelancer_30,Bangladesh,"Django, DevOps",23.91,2.64,71,0.915,3.21,0.68,0.583,0.76,1
+31,freelancer_31,UK,"Matplotlib, Azure, Python",17.06,9.18,152,0.496,4.8,0.53,0.47,0.791,1
+32,freelancer_32,India,"DevOps, PHP",24.22,0.2,74,0.441,4.88,0.73,0.401,0.776,1
+33,freelancer_33,UK,"Azure, Django, PowerBI",7.85,0.2,168,0.849,3.81,1.81,0.666,0.78,0
+34,freelancer_34,Bangladesh,"Android, Machine Learning",30.29,4.73,53,0.655,3.64,1.81,0.494,0.694,0
+35,freelancer_35,USA,"Android, PHP, UI/UX",20.64,1.45,171,0.725,4.26,0.81,0.637,0.806,1
+36,freelancer_36,Ukraine,"DevOps, Flask",5.0,3.29,189,0.442,5.0,1.49,0.428,0.775,1
+37,freelancer_37,Ukraine,"Flask, Machine Learning",14.9,0.62,66,0.601,3.74,2.82,0.408,0.665,0
+38,freelancer_38,Pakistan,"JavaScript, PowerBI, WordPress, Python",16.9,5.49,93,0.629,4.64,0.59,0.409,0.819,1
+39,freelancer_39,Ukraine,"AWS, Python",28.81,0.7,97,0.658,4.38,1.33,0.55,0.785,1
+40,freelancer_40,Ukraine,"Graphic Design, Machine Learning",37.31,3.78,17,0.747,4.3,1.85,0.58,0.797,1
+41,freelancer_41,India,"Pandas, UI/UX, Flask",18.58,3.96,184,0.791,5.0,0.03,0.736,0.926,1
+42,freelancer_42,Philippines,"Machine Learning, PHP",16.65,0.24,193,0.877,4.48,3.76,0.716,0.825,1
+43,freelancer_43,UK,"Seaborn, JavaScript, Node.js, Flask",30.2,3.54,76,0.894,4.28,2.1,0.699,0.842,1
+44,freelancer_44,USA,"Node.js, Android",22.2,3.06,107,0.725,4.4,1.77,0.566,0.802,0
+45,freelancer_45,USA,"NumPy, DevOps",28.34,0.2,49,0.373,4.06,1.01,0.363,0.657,0
+46,freelancer_46,India,"Graphic Design, Android, Azure, NumPy",6.94,2.24,183,0.75,3.52,1.16,0.478,0.727,1
+47,freelancer_47,India,"Django, Flask, SQL",10.03,0.98,88,0.551,3.48,2.01,0.407,0.635,0
+48,freelancer_48,Ukraine,"Flask, AWS",17.93,0.79,179,0.831,4.14,2.5,0.643,0.796,1
+49,freelancer_49,USA,"Mobile, PowerBI, UI/UX",11.68,0.56,175,0.878,4.84,2.31,0.82,0.894,1
+50,freelancer_50,Pakistan,"PHP, AWS, Matplotlib",28.04,3.81,35,0.814,3.76,0.45,0.569,0.79,1
+51,freelancer_51,Pakistan,"Data Science, Graphic Design, Pandas",28.08,2.42,151,0.951,5.0,2.84,0.884,0.926,1
+52,freelancer_52,UK,"JavaScript, UI/UX, Node.js",21.44,0.93,55,0.84,3.92,0.22,0.699,0.821,1
+53,freelancer_53,Pakistan,"Django, DevOps",22.12,2.03,141,0.622,5.0,1.38,0.619,0.84,1
+54,freelancer_54,USA,"SQL, Matplotlib",5.05,3.22,82,0.652,4.03,0.35,0.416,0.764,1
+55,freelancer_55,Ukraine,"Android, PHP, Mobile",22.99,1.01,176,0.936,4.78,0.79,0.784,0.937,1
+56,freelancer_56,USA,"UI/UX, Mobile, Node.js",15.78,4.37,119,0.491,4.34,1.59,0.417,0.717,0
+57,freelancer_57,Bangladesh,"NumPy, Data Science",15.82,0.97,39,0.487,4.25,1.78,0.425,0.702,0
+58,freelancer_58,USA,"Django, HTML/CSS",12.49,2.56,83,0.959,4.33,0.55,0.779,0.901,1
+59,freelancer_59,Ukraine,"Graphic Design, Machine Learning, React",8.12,1.87,101,0.75,3.99,2.15,0.521,0.759,0
+60,freelancer_60,Pakistan,"NumPy, PHP",23.54,4.91,192,0.903,4.29,1.75,0.811,0.853,1
+61,freelancer_61,Philippines,"HTML/CSS, DevOps",21.48,0.2,177,0.86,4.79,0.83,0.822,0.911,1
+62,freelancer_62,UK,"Node.js, Matplotlib",13.75,1.61,198,0.649,3.87,1.77,0.462,0.717,0
+63,freelancer_63,Bangladesh,"React, PHP",25.88,2.67,43,0.891,4.87,2.09,0.847,0.906,1
+64,freelancer_64,Pakistan,"Machine Learning, JavaScript, Node.js",13.16,5.3,132,0.62,3.7,1.97,0.413,0.685,0
+65,freelancer_65,UK,"Machine Learning, Data Science",7.79,3.95,74,0.914,4.69,2.66,0.901,0.882,1
+66,freelancer_66,Pakistan,"UI/UX, Machine Learning, JavaScript, PHP",9.08,3.33,177,0.832,4.95,1.68,0.83,0.902,1
+67,freelancer_67,Bangladesh,"NumPy, Mobile, AWS",24.11,1.53,122,0.346,4.37,1.01,0.275,0.682,0
+68,freelancer_68,USA,"PHP, Azure, JavaScript, UI/UX",19.89,0.2,18,0.807,3.89,0.67,0.611,0.797,0
+69,freelancer_69,Ukraine,"React, Graphic Design",23.76,9.85,151,0.815,4.45,2.83,0.8,0.818,1
+70,freelancer_70,Philippines,"Node.js, Seaborn, Flask",19.71,5.14,172,0.831,4.8,0.93,0.707,0.9,1
+71,freelancer_71,Bangladesh,"Data Science, PHP, Node.js",22.9,2.52,127,0.661,4.95,0.24,0.693,0.871,1
+72,freelancer_72,Ukraine,"PowerBI, HTML/CSS, Pandas, Machine Learning",15.07,0.98,8,0.457,4.51,1.57,0.348,0.725,1
+73,freelancer_73,USA,"Graphic Design, Pandas, Mobile",13.73,2.38,135,0.879,4.33,2.84,0.76,0.827,1
+74,freelancer_74,Bangladesh,"AWS, Azure, Node.js, UI/UX",28.88,0.75,25,0.754,3.69,1.83,0.562,0.733,1
+75,freelancer_75,India,"Django, Pandas",5.0,2.28,177,0.623,4.74,3.04,0.547,0.779,1
+76,freelancer_76,Philippines,"AWS, PowerBI, NumPy",17.83,2.55,69,0.633,4.62,2.63,0.439,0.777,0
+77,freelancer_77,Pakistan,"SQL, React, Python",17.53,4.06,113,0.856,3.6,0.53,0.548,0.785,0
+78,freelancer_78,Pakistan,"NumPy, Django, Pandas, Matplotlib",28.23,3.17,112,0.737,3.54,0.0,0.473,0.747,1
+79,freelancer_79,Philippines,"PHP, Mobile",15.1,5.82,33,0.812,3.75,1.96,0.596,0.758,1
+80,freelancer_80,India,"Seaborn, WordPress, Data Science",5.0,2.16,123,0.803,3.93,0.27,0.664,0.808,1
+81,freelancer_81,Ukraine,"Data Science, Machine Learning",23.39,1.66,143,0.716,4.86,0.39,0.672,0.877,1
+82,freelancer_82,USA,"Azure, Data Science, Django",32.58,4.48,130,0.795,3.53,1.34,0.544,0.74,0
+83,freelancer_83,Pakistan,"HTML/CSS, WordPress, Mobile, Azure",7.98,0.65,156,0.509,3.7,3.84,0.355,0.608,0
+84,freelancer_84,Ukraine,"React, AWS, NumPy",29.55,3.62,79,0.956,4.62,4.34,0.815,0.856,1
+85,freelancer_85,India,"NumPy, Android",21.13,11.65,130,0.757,4.5,2.65,0.558,0.807,0
+86,freelancer_86,Ukraine,"React, HTML/CSS",14.27,4.61,106,0.3,4.54,1.87,0.266,0.667,0
+87,freelancer_87,Pakistan,"JavaScript, NumPy, Node.js",18.51,2.02,61,0.566,4.9,2.5,0.558,0.787,1
+88,freelancer_88,UK,"SQL, HTML/CSS, JavaScript",26.87,7.16,91,0.864,3.82,0.15,0.635,0.82,1
+89,freelancer_89,USA,"JavaScript, Mobile",13.33,3.68,105,0.413,4.37,1.49,0.347,0.695,0
+90,freelancer_90,UK,"NumPy, Flask",6.05,4.51,58,0.804,4.4,1.04,0.679,0.845,1
+91,freelancer_91,Philippines,"Django, WordPress",21.54,0.77,20,0.519,5.0,0.96,0.506,0.812,1
+92,freelancer_92,Ukraine,"SQL, Azure",20.17,8.23,161,0.678,4.25,1.16,0.558,0.782,0
+93,freelancer_93,USA,"AWS, Node.js",6.99,2.85,118,0.646,4.38,1.2,0.536,0.784,1
+94,freelancer_94,India,"Mobile, iOS",23.41,3.54,188,0.864,3.5,1.36,0.576,0.76,0
+95,freelancer_95,USA,"NumPy, JavaScript",21.94,0.2,145,0.642,4.06,0.47,0.45,0.762,1
+96,freelancer_96,USA,"SQL, UI/UX, DevOps, Android",26.23,7.32,72,0.687,3.53,1.3,0.449,0.703,0
+97,freelancer_97,India,"SQL, Mobile",6.67,0.2,28,0.56,4.67,0.63,0.533,0.797,1
+98,freelancer_98,Philippines,"Graphic Design, Seaborn",31.68,2.7,105,0.676,4.73,0.95,0.519,0.838,1
+99,freelancer_99,USA,"Node.js, Android, PowerBI",23.37,0.8,19,0.434,4.21,1.87,0.355,0.678,0
+100,freelancer_100,Philippines,"Python, UI/UX",34.55,4.96,37,0.648,4.27,1.78,0.528,0.761,0
+101,freelancer_101,Philippines,"Machine Learning, Graphic Design, PowerBI",25.62,5.26,117,0.768,4.37,1.09,0.61,0.828,0
+102,freelancer_102,Philippines,"Data Science, WordPress",9.3,2.18,61,0.694,4.29,0.26,0.577,0.809,1
+103,freelancer_103,Pakistan,"Node.js, HTML/CSS, Django",37.09,2.79,115,0.787,5.0,0.46,0.819,0.916,1
+104,freelancer_104,Bangladesh,"Android, Matplotlib, Django",22.8,4.25,110,0.561,3.88,1.19,0.424,0.699,1
+105,freelancer_105,Philippines,"AWS, iOS",19.56,3.86,86,0.784,4.8,0.63,0.775,0.89,1
+106,freelancer_106,India,"UI/UX, Machine Learning",15.6,1.47,127,0.793,4.0,1.38,0.647,0.79,1
+107,freelancer_107,Bangladesh,"Android, Machine Learning, Matplotlib",21.24,5.15,39,0.606,4.78,0.93,0.527,0.819,0
+108,freelancer_108,Philippines,"Graphic Design, Machine Learning",16.66,0.45,162,0.792,5.0,1.73,0.734,0.893,1
+109,freelancer_109,India,"Django, React",23.12,3.03,122,0.544,3.85,3.07,0.416,0.652,0
+110,freelancer_110,India,"UI/UX, Mobile, Python",29.96,4.31,175,0.423,4.28,2.2,0.348,0.675,0
+111,freelancer_111,UK,"JavaScript, Django, PHP",15.43,0.2,70,0.761,4.41,1.13,0.642,0.829,1
+112,freelancer_112,UK,"Graphic Design, Mobile, Azure",22.85,3.55,103,0.884,4.84,0.72,0.828,0.927,1
+113,freelancer_113,USA,"SQL, JavaScript, UI/UX",7.75,4.37,132,0.561,4.6,1.36,0.477,0.775,1
+114,freelancer_114,Philippines,"SQL, Flask",16.48,2.75,9,0.923,4.79,0.88,0.956,0.932,1
+115,freelancer_115,Philippines,"Graphic Design, Data Science, Django",34.04,11.69,104,0.557,4.54,2.83,0.507,0.738,0
+116,freelancer_116,Bangladesh,"iOS, Node.js, Seaborn",9.51,0.42,193,0.574,4.89,1.2,0.572,0.815,1
+117,freelancer_117,India,"Django, WordPress, Python",18.79,0.2,181,0.797,4.78,0.73,0.823,0.89,1
+118,freelancer_118,Philippines,"Seaborn, Python, Azure",17.4,2.01,99,0.967,4.08,0.05,0.791,0.886,1
+119,freelancer_119,USA,"Mobile, React, Seaborn",18.8,2.07,17,0.646,3.65,0.72,0.455,0.713,0
+120,freelancer_120,Ukraine,"NumPy, SQL, WordPress, Mobile",29.98,1.12,36,0.575,4.16,1.13,0.452,0.736,0
+121,freelancer_121,Ukraine,"AWS, HTML/CSS",23.56,0.39,135,0.829,4.19,1.27,0.605,0.826,1
+122,freelancer_122,Ukraine,"PHP, SQL, iOS",25.94,2.39,113,0.725,4.37,2.57,0.653,0.783,0
+123,freelancer_123,Pakistan,"React, AWS, SQL",16.1,1.24,36,0.873,4.65,2.42,0.779,0.869,1
+124,freelancer_124,India,"Flask, UI/UX, Node.js",25.42,1.04,21,0.588,3.75,2.86,0.41,0.661,0
+125,freelancer_125,Ukraine,"UI/UX, Django, PowerBI",17.02,3.48,123,0.657,4.77,3.28,0.569,0.789,0
+126,freelancer_126,Pakistan,"Django, Seaborn, UI/UX",10.33,0.31,88,0.978,4.41,1.13,0.803,0.905,1
+127,freelancer_127,Ukraine,"PowerBI, DevOps, JavaScript, Pandas",27.91,2.4,60,0.863,5.0,1.9,0.894,0.914,1
+128,freelancer_128,USA,"Mobile, NumPy, Android",19.45,1.65,26,0.796,3.22,2.24,0.452,0.688,0
+129,freelancer_129,UK,"PHP, Data Science",18.56,2.61,17,0.791,4.19,1.28,0.728,0.812,1
+130,freelancer_130,USA,"Python, AWS, PHP",31.72,1.89,7,0.506,4.31,1.89,0.395,0.713,0
+131,freelancer_131,Pakistan,"Django, Seaborn, Machine Learning",12.25,2.41,45,0.822,4.51,0.89,0.693,0.866,1
+132,freelancer_132,India,"Mobile, Python",11.37,0.82,123,0.524,4.07,0.69,0.375,0.717,1
+133,freelancer_133,Bangladesh,"NumPy, UI/UX",23.76,0.64,195,0.978,4.51,1.63,0.881,0.906,1
+134,freelancer_134,Philippines,"DevOps, Node.js",19.23,2.99,33,0.401,4.07,0.33,0.299,0.681,0
+135,freelancer_135,USA,"Matplotlib, UI/UX, JavaScript, Data Science",28.92,2.16,72,0.734,4.34,1.81,0.557,0.798,0
+136,freelancer_136,India,"JavaScript, HTML/CSS, PHP",11.95,0.2,110,0.844,4.53,0.91,0.706,0.876,1
+137,freelancer_137,Philippines,"JavaScript, Seaborn, Python, Data Science",13.04,2.73,180,0.783,4.15,0.65,0.679,0.818,1
+138,freelancer_138,UK,"Django, Mobile, iOS",20.69,5.83,22,0.876,3.53,0.82,0.577,0.778,1
+139,freelancer_139,UK,"Graphic Design, WordPress",5.0,0.37,157,0.935,4.76,0.76,0.969,0.936,1
+140,freelancer_140,Philippines,"DevOps, Node.js",19.36,3.98,113,0.56,4.69,2.3,0.417,0.766,0
+141,freelancer_141,UK,"Android, Graphic Design, Node.js, Machine Learning",34.37,1.11,179,0.947,4.37,1.7,0.733,0.878,1
+142,freelancer_142,India,"JavaScript, NumPy, Machine Learning",5.65,2.69,18,0.944,4.53,0.51,0.72,0.918,1
+143,freelancer_143,USA,"Mobile, Graphic Design",13.67,5.97,193,0.351,4.9,1.32,0.369,0.735,0
+144,freelancer_144,India,"Machine Learning, Azure, AWS",14.6,1.45,156,0.355,4.52,1.67,0.294,0.688,0
+145,freelancer_145,India,"SQL, PowerBI",20.97,1.34,138,0.75,4.41,1.09,0.686,0.826,1
+146,freelancer_146,Philippines,"Django, JavaScript, iOS",17.42,6.24,88,0.358,4.18,0.68,0.307,0.671,0
+147,freelancer_147,Bangladesh,"DevOps, Python, UI/UX, AWS",27.62,0.2,150,0.617,3.82,0.47,0.517,0.727,1
+148,freelancer_148,Bangladesh,"UI/UX, Data Science",25.96,2.37,57,0.74,4.51,2.57,0.707,0.804,0
+149,freelancer_149,USA,"JavaScript, SQL",15.07,0.64,175,0.947,4.67,0.47,0.769,0.936,1
+150,freelancer_150,Philippines,"Django, Machine Learning, Pandas",20.98,0.48,45,0.513,4.36,1.84,0.396,0.722,0
+151,freelancer_151,Bangladesh,"Django, DevOps, PHP",24.48,3.7,166,0.377,4.56,0.17,0.305,0.73,0
+152,freelancer_152,UK,"AWS, React",11.53,6.07,12,0.391,4.8,0.61,0.387,0.753,0
+153,freelancer_153,Bangladesh,"HTML/CSS, Matplotlib, Node.js",28.95,0.39,63,0.642,4.31,1.65,0.493,0.766,0
+154,freelancer_154,UK,"SQL, AWS, HTML/CSS, Pandas",22.5,0.37,178,0.437,4.22,1.57,0.366,0.686,0
+155,freelancer_155,USA,"UI/UX, Pandas, Matplotlib",24.27,0.28,165,0.796,4.6,3.49,0.745,0.815,0
+156,freelancer_156,India,"Machine Learning, PHP, PowerBI",19.15,2.72,86,0.831,4.35,1.02,0.751,0.849,0
+157,freelancer_157,India,"iOS, DevOps",12.04,1.8,174,0.759,3.94,0.91,0.56,0.781,1
+158,freelancer_158,Bangladesh,"NumPy, Node.js, SQL, Graphic Design",21.97,1.27,71,0.513,5.0,1.54,0.503,0.799,1
+159,freelancer_159,UK,"UI/UX, Pandas, Azure",23.71,0.33,130,0.875,3.26,0.14,0.517,0.762,0
+160,freelancer_160,Pakistan,"SQL, DevOps, Machine Learning",9.11,4.43,83,0.461,3.85,0.96,0.374,0.666,0
+161,freelancer_161,Ukraine,"UI/UX, Seaborn",29.46,0.2,84,0.576,4.28,0.28,0.487,0.767,1
+162,freelancer_162,Pakistan,"JavaScript, Django, HTML/CSS",18.1,0.56,26,0.849,3.75,0.5,0.557,0.8,1
+163,freelancer_163,Ukraine,"React, UI/UX",27.6,0.2,49,0.493,3.75,1.06,0.358,0.664,0
+164,freelancer_164,Pakistan,"WordPress, AWS, Seaborn",12.46,1.5,104,0.719,4.82,2.87,0.662,0.825,1
+165,freelancer_165,India,"Node.js, Python",19.76,1.01,17,0.994,5.0,1.62,0.937,0.966,1
+166,freelancer_166,Philippines,"Python, Azure, Flask",11.23,0.8,52,0.51,3.1,2.57,0.302,0.568,0
+167,freelancer_167,India,"Flask, Python, PowerBI, HTML/CSS",16.82,2.4,14,0.427,4.0,2.45,0.294,0.64,0
+168,freelancer_168,Ukraine,"NumPy, React, PowerBI, Azure",26.01,6.75,110,0.923,4.55,0.78,0.616,0.908,1
+169,freelancer_169,Philippines,"NumPy, Seaborn, Azure",21.32,1.57,188,0.877,4.16,0.69,0.69,0.851,1
+170,freelancer_170,UK,"UI/UX, Mobile",5.0,3.54,165,0.755,4.83,0.05,0.755,0.895,1
+171,freelancer_171,Bangladesh,"SQL, UI/UX, HTML/CSS",27.01,1.62,20,0.684,4.07,0.34,0.508,0.78,0
+172,freelancer_172,Pakistan,"HTML/CSS, DevOps, SQL",21.29,6.85,101,0.86,3.85,1.02,0.576,0.804,0
+173,freelancer_173,UK,"Graphic Design, iOS, AWS",32.47,1.47,102,0.898,4.15,0.11,0.617,0.869,1
+174,freelancer_174,UK,"PHP, NumPy, PowerBI, DevOps",22.7,1.74,53,0.654,4.57,1.14,0.578,0.809,1
+175,freelancer_175,Bangladesh,"WordPress, HTML/CSS, Python",17.62,0.88,155,0.614,4.31,1.1,0.493,0.767,1
+176,freelancer_176,UK,"JavaScript, SQL",19.5,3.83,34,0.63,4.49,0.78,0.447,0.799,1
+177,freelancer_177,Bangladesh,"HTML/CSS, Node.js",5.0,0.75,61,0.833,3.96,1.69,0.629,0.793,1
+178,freelancer_178,USA,"Seaborn, Django, iOS, DevOps",10.59,9.48,66,0.765,4.85,0.6,0.685,0.889,1
+179,freelancer_179,Bangladesh,"Node.js, AWS, Python",17.31,0.5,80,0.538,4.75,0.9,0.517,0.793,1
+180,freelancer_180,Ukraine,"DevOps, Data Science, WordPress",7.41,0.95,196,0.854,3.36,2.13,0.489,0.726,0
+181,freelancer_181,Pakistan,"PowerBI, NumPy",29.64,0.61,49,0.533,4.39,1.06,0.456,0.748,0
+182,freelancer_182,Philippines,"Python, Node.js",13.15,3.43,191,0.653,3.58,2.56,0.439,0.671,0
+183,freelancer_183,Philippines,"Azure, Node.js",5.59,0.2,43,0.506,4.85,3.01,0.442,0.75,1
+184,freelancer_184,Pakistan,"DevOps, Seaborn",13.76,4.11,74,0.791,4.6,1.13,0.743,0.86,1
+185,freelancer_185,Philippines,"Seaborn, Matplotlib",8.25,5.74,49,0.621,4.48,0.91,0.541,0.792,0
+186,freelancer_186,Bangladesh,"Machine Learning, iOS",24.33,1.54,127,0.837,3.86,1.13,0.659,0.795,1
+187,freelancer_187,Ukraine,"JavaScript, Matplotlib, Android",25.57,1.37,17,0.933,3.94,0.65,0.691,0.847,1
+188,freelancer_188,USA,"HTML/CSS, AWS, Matplotlib",29.51,3.38,97,0.602,4.93,0.51,0.652,0.843,1
+189,freelancer_189,Ukraine,"DevOps, Node.js",14.93,3.72,69,0.783,4.68,1.83,0.598,0.852,1
+190,freelancer_190,Philippines,"Machine Learning, JavaScript",10.5,0.52,53,0.766,4.65,1.69,0.737,0.846,1
+191,freelancer_191,USA,"HTML/CSS, iOS",12.97,0.51,107,0.887,4.87,0.65,0.847,0.933,1
+192,freelancer_192,Pakistan,"iOS, Android",10.66,1.53,165,0.906,4.83,0.11,0.905,0.946,1
+193,freelancer_193,USA,"Python, DevOps",24.95,0.75,122,0.764,4.31,0.55,0.625,0.83,1
+194,freelancer_194,UK,"WordPress, PHP, Azure",27.41,1.32,122,0.779,4.37,2.49,0.659,0.803,1
+195,freelancer_195,India,"Mobile, JavaScript, React",16.64,1.08,194,0.549,4.15,0.04,0.497,0.748,0
+196,freelancer_196,UK,"Matplotlib, Python, UI/UX",11.39,6.83,159,0.904,4.7,0.4,0.603,0.925,1
+197,freelancer_197,Pakistan,"PHP, DevOps, Android, AWS",28.85,2.38,151,0.9,3.58,1.89,0.661,0.771,1
+198,freelancer_198,Philippines,"NumPy, AWS",19.38,1.84,30,0.809,4.46,1.53,0.69,0.843,1
+199,freelancer_199,Philippines,"Machine Learning, DevOps, Flask",17.57,1.54,119,0.779,3.53,1.23,0.556,0.736,0
+200,freelancer_200,USA,"DevOps, WordPress",28.16,0.76,135,0.659,4.61,1.6,0.604,0.806,1
+201,freelancer_201,Bangladesh,"DevOps, Azure, UI/UX",25.9,7.5,33,0.654,3.79,1.22,0.458,0.721,0
+202,freelancer_202,Ukraine,"UI/UX, AWS, Pandas, Machine Learning",5.0,1.48,148,0.603,4.22,1.06,0.514,0.754,0
+203,freelancer_203,India,"SQL, PHP",20.92,0.33,126,0.644,4.58,0.38,0.51,0.822,1
+204,freelancer_204,Bangladesh,"DevOps, Django",29.33,1.57,33,0.772,3.9,0.32,0.598,0.793,1
+205,freelancer_205,Pakistan,"Android, Data Science",8.94,2.62,192,0.737,4.23,1.51,0.581,0.793,1
+206,freelancer_206,Ukraine,"WordPress, Azure",25.06,0.59,92,0.814,4.8,1.59,0.713,0.881,1
+207,freelancer_207,Philippines,"Django, Node.js",5.0,1.7,179,0.901,3.79,1.25,0.701,0.807,1
+208,freelancer_208,USA,"React, DevOps",20.03,9.96,83,0.3,4.85,1.67,0.305,0.705,1
+209,freelancer_209,Ukraine,"Seaborn, PHP",10.31,3.03,130,0.634,4.4,2.21,0.482,0.762,0
+210,freelancer_210,Philippines,"Seaborn, SQL",7.24,2.76,153,0.85,4.02,2.58,0.538,0.788,1
+211,freelancer_211,Bangladesh,"Mobile, PHP, Android, NumPy",23.95,1.53,62,0.678,3.93,1.24,0.532,0.745,0
+212,freelancer_212,Bangladesh,"Django, Data Science",13.01,2.08,126,0.52,4.42,0.51,0.472,0.758,0
+213,freelancer_213,India,"AWS, UI/UX",26.91,3.99,80,0.746,4.09,1.94,0.531,0.772,1
+214,freelancer_214,India,"Seaborn, Mobile, WordPress",11.14,0.85,191,0.686,4.49,0.03,0.682,0.833,1
+215,freelancer_215,USA,"Mobile, WordPress, Node.js",37.72,3.46,106,0.55,4.55,1.93,0.467,0.754,1
+216,freelancer_216,Ukraine,"Django, Android, Machine Learning",21.2,4.82,139,0.676,4.64,0.37,0.601,0.84,1
+217,freelancer_217,India,"Mobile, PowerBI, Azure",10.59,5.48,128,0.525,4.52,2.0,0.475,0.741,0
+218,freelancer_218,Bangladesh,"Flask, NumPy, Node.js",5.0,1.36,149,0.751,3.8,0.2,0.592,0.777,0
+219,freelancer_219,Ukraine,"AWS, Seaborn",32.21,1.65,37,0.78,3.07,2.11,0.469,0.669,1
+220,freelancer_220,Bangladesh,"UI/UX, JavaScript",43.49,4.26,109,0.71,4.04,1.53,0.496,0.762,1
+221,freelancer_221,Pakistan,"Matplotlib, PHP, HTML/CSS",17.53,1.44,71,0.86,3.61,0.15,0.644,0.795,0
+222,freelancer_222,Bangladesh,"React, Mobile",24.59,3.49,28,0.693,4.43,1.27,0.566,0.805,0
+223,freelancer_223,USA,"React, Machine Learning, SQL",14.1,1.04,141,0.849,5.0,0.41,0.762,0.939,1
+224,freelancer_224,UK,"AWS, HTML/CSS, React, NumPy",29.99,0.49,165,0.824,4.26,1.02,0.722,0.837,1
+225,freelancer_225,Pakistan,"Android, DevOps, HTML/CSS",33.1,1.84,195,0.672,4.9,3.42,0.648,0.806,1
+226,freelancer_226,Pakistan,"HTML/CSS, Azure, UI/UX",17.04,0.26,102,0.581,3.43,0.53,0.368,0.67,0
+227,freelancer_227,USA,"JavaScript, Graphic Design",33.48,6.7,38,0.854,4.58,0.29,0.802,0.897,1
+228,freelancer_228,Ukraine,"HTML/CSS, Mobile, Android",12.93,1.77,72,0.963,3.03,0.02,0.565,0.77,1
+229,freelancer_229,Ukraine,"Flask, Node.js, Data Science",29.83,2.69,160,0.852,3.96,1.14,0.652,0.811,1
+230,freelancer_230,USA,"JavaScript, React, Machine Learning",35.99,0.2,114,0.851,4.09,2.97,0.725,0.788,1
+231,freelancer_231,India,"Azure, SQL, Node.js",19.34,2.56,149,0.542,4.01,2.2,0.431,0.687,0
+232,freelancer_232,Pakistan,"Azure, UI/UX, Machine Learning",15.95,4.82,61,0.959,4.35,0.06,0.871,0.913,1
+233,freelancer_233,India,"Flask, SQL",22.74,3.37,135,0.753,3.97,0.96,0.597,0.781,0
+234,freelancer_234,Bangladesh,"React, AWS, Node.js",19.49,5.26,15,0.564,3.81,0.46,0.358,0.707,0
+235,freelancer_235,Pakistan,"JavaScript, Machine Learning, UI/UX",28.18,2.03,27,0.636,4.31,3.1,0.464,0.735,1
+236,freelancer_236,Pakistan,"NumPy, UI/UX",23.35,1.31,74,0.707,4.36,0.87,0.596,0.81,1
+237,freelancer_237,Philippines,"Matplotlib, Pandas",27.62,2.76,76,0.553,4.4,1.53,0.426,0.747,1
+238,freelancer_238,UK,"Machine Learning, Django",23.89,4.26,102,0.866,2.85,1.52,0.458,0.686,0
+239,freelancer_239,Ukraine,"Mobile, NumPy",14.1,1.57,93,0.694,5.0,0.34,0.644,0.886,1
+240,freelancer_240,Pakistan,"Pandas, iOS",18.7,1.46,73,0.805,4.44,0.45,0.678,0.861,1
+241,freelancer_241,Ukraine,"NumPy, JavaScript, Machine Learning",17.04,0.53,191,0.661,4.62,0.42,0.56,0.831,1
+242,freelancer_242,Bangladesh,"Flask, Node.js, Django",20.44,0.2,63,0.805,4.34,1.82,0.694,0.823,1
+243,freelancer_243,Ukraine,"Machine Learning, SQL",7.54,3.03,165,0.612,3.72,0.88,0.536,0.706,0
+244,freelancer_244,India,"Flask, iOS, Mobile",17.93,0.46,121,0.742,3.84,4.3,0.522,0.696,0
+245,freelancer_245,India,"Matplotlib, Seaborn",15.22,2.62,145,0.487,3.89,1.8,0.309,0.662,0
+246,freelancer_246,Philippines,"Django, HTML/CSS",12.88,2.93,171,0.3,4.2,0.21,0.252,0.663,0
+247,freelancer_247,UK,"Matplotlib, AWS, Seaborn",12.71,1.04,93,0.736,4.33,1.56,0.594,0.803,1
+248,freelancer_248,Bangladesh,"iOS, NumPy, Django",9.94,0.2,148,0.675,4.84,2.07,0.564,0.827,1
+249,freelancer_249,India,"React, iOS",20.66,1.34,192,0.91,4.56,1.84,0.837,0.883,1
+250,freelancer_250,USA,"Azure, NumPy, iOS",27.77,1.08,134,0.718,4.13,0.34,0.595,0.799,1
+251,freelancer_251,Bangladesh,"iOS, Flask, DevOps",22.61,3.19,159,0.835,3.72,0.43,0.689,0.793,1
+252,freelancer_252,Ukraine,"Pandas, SQL",20.89,1.17,12,0.576,4.6,1.12,0.51,0.785,0
+253,freelancer_253,Bangladesh,"React, HTML/CSS, Pandas",18.92,3.47,7,0.467,4.44,2.11,0.365,0.709,0
+254,freelancer_254,UK,"PHP, JavaScript, Mobile",27.63,1.62,53,0.424,4.73,1.93,0.421,0.73,0
+255,freelancer_255,India,"DevOps, PowerBI",26.61,0.93,71,0.82,4.23,1.96,0.745,0.813,1
+256,freelancer_256,Bangladesh,"Azure, Python",23.19,0.38,99,0.625,3.65,1.16,0.442,0.697,0
+257,freelancer_257,Ukraine,"DevOps, React, Graphic Design, Node.js",11.52,4.22,173,0.689,3.36,1.05,0.509,0.69,0
+258,freelancer_258,Philippines,"Django, Node.js",25.8,2.5,69,0.605,4.53,2.54,0.516,0.759,0
+259,freelancer_259,Philippines,"React, Matplotlib",6.78,4.65,148,0.502,3.99,1.24,0.403,0.69,0
+260,freelancer_260,India,"Graphic Design, Python",19.15,1.32,29,0.708,3.81,0.66,0.566,0.754,1
+261,freelancer_261,Philippines,"Node.js, Pandas, Android",19.67,0.88,126,0.3,4.47,1.49,0.292,0.667,0
+262,freelancer_262,USA,"SQL, React, Node.js, DevOps",18.78,5.67,111,0.857,4.29,2.0,0.808,0.832,1
+263,freelancer_263,UK,"Data Science, NumPy",10.94,2.51,91,0.904,3.74,0.06,0.588,0.826,1
+264,freelancer_264,Philippines,"PowerBI, SQL",26.37,2.21,162,0.803,3.69,0.7,0.526,0.773,0
+265,freelancer_265,Philippines,"Django, PowerBI",25.43,0.8,17,0.488,3.32,0.01,0.312,0.636,0
+266,freelancer_266,USA,"Python, React",12.97,0.72,145,0.3,4.57,0.58,0.275,0.696,0
+267,freelancer_267,UK,"AWS, SQL, Pandas",24.94,0.79,149,0.799,4.28,1.97,0.649,0.811,1
+268,freelancer_268,Bangladesh,"UI/UX, PowerBI, Machine Learning",10.24,2.03,53,0.729,4.04,0.52,0.515,0.789,1
+269,freelancer_269,UK,"UI/UX, Python, PHP",23.51,1.71,78,0.898,4.17,0.07,0.709,0.872,1
+270,freelancer_270,Pakistan,"Python, Matplotlib, Flask, PowerBI",16.5,1.26,162,0.729,4.12,1.28,0.579,0.783,1
+271,freelancer_271,India,"Matplotlib, SQL",5.0,1.18,74,0.879,4.3,0.57,0.672,0.869,1
+272,freelancer_272,India,"Android, Machine Learning, Matplotlib",29.97,2.18,75,0.747,3.99,1.56,0.532,0.769,1
+273,freelancer_273,Pakistan,"NumPy, Azure, PHP",20.51,3.58,126,0.796,4.45,1.57,0.601,0.837,1
+274,freelancer_274,USA,"Seaborn, PHP, Azure",6.67,2.32,158,0.71,4.11,2.09,0.539,0.759,0
+275,freelancer_275,Pakistan,"Graphic Design, React, Azure",22.72,7.82,17,0.824,4.24,1.3,0.683,0.829,0
+276,freelancer_276,Bangladesh,"PHP, HTML/CSS",5.0,3.11,91,0.699,5.0,1.76,0.676,0.859,1
+277,freelancer_277,Bangladesh,"Seaborn, Pandas",32.82,4.48,121,0.695,4.61,1.13,0.606,0.828,1
+278,freelancer_278,India,"Pandas, HTML/CSS",10.73,2.21,162,0.796,5.0,0.08,0.767,0.927,1
+279,freelancer_279,Bangladesh,"Matplotlib, SQL, Seaborn",22.92,1.08,18,0.706,3.58,0.42,0.479,0.733,0
+280,freelancer_280,India,"Pandas, React",22.39,2.21,135,0.912,4.25,0.47,0.749,0.877,1
+281,freelancer_281,Pakistan,"JavaScript, PowerBI, Python",23.09,0.22,18,0.444,4.73,0.53,0.423,0.765,0
+282,freelancer_282,Pakistan,"Machine Learning, Python, Azure, Seaborn",14.44,0.82,166,0.717,4.65,0.56,0.62,0.851,1
+283,freelancer_283,Philippines,"PHP, Graphic Design, JavaScript",18.25,1.3,30,0.486,5.0,0.21,0.431,0.816,1
+284,freelancer_284,Philippines,"WordPress, Python, Android",34.4,8.41,25,0.34,3.95,0.32,0.244,0.647,0
+285,freelancer_285,Pakistan,"Matplotlib, WordPress, Azure",22.77,1.8,160,0.692,4.75,0.31,0.65,0.858,1
+286,freelancer_286,India,"React, UI/UX, WordPress, Android",17.05,7.51,78,0.561,3.88,0.95,0.436,0.704,0
+287,freelancer_287,Pakistan,"UI/UX, AWS, Python",5.0,6.55,147,0.63,4.15,1.05,0.495,0.756,0
+288,freelancer_288,Pakistan,"Pandas, HTML/CSS",9.67,2.25,32,0.928,4.31,1.2,0.722,0.875,1
+289,freelancer_289,Ukraine,"Mobile, PHP",33.55,1.75,80,0.892,4.67,0.45,0.794,0.917,1
+290,freelancer_290,USA,"WordPress, Azure",26.76,1.51,181,0.863,4.85,0.34,0.744,0.929,1
+291,freelancer_291,Pakistan,"React, JavaScript",15.72,4.1,82,0.631,4.08,0.51,0.503,0.76,0
+292,freelancer_292,Bangladesh,"PowerBI, DevOps, Node.js, NumPy",19.46,1.04,56,0.727,4.91,1.12,0.609,0.872,1
+293,freelancer_293,India,"PHP, Matplotlib",13.76,1.54,49,0.929,3.91,2.07,0.753,0.814,0
+294,freelancer_294,USA,"Pandas, iOS",24.3,1.45,108,0.791,3.79,1.4,0.559,0.766,0
+295,freelancer_295,Philippines,"PHP, Pandas",23.29,1.46,161,0.758,4.63,0.53,0.589,0.864,1
+296,freelancer_296,UK,"Mobile, React, WordPress, Flask",31.55,2.02,130,0.688,4.07,2.55,0.582,0.738,0
+297,freelancer_297,India,"Mobile, iOS",14.42,5.6,130,0.686,4.27,0.22,0.568,0.805,0
+298,freelancer_298,Bangladesh,"PHP, Android, PowerBI",31.18,0.52,91,0.579,4.46,1.35,0.512,0.766,1
+299,freelancer_299,India,"PHP, Seaborn",9.88,9.51,121,0.82,3.54,0.9,0.554,0.758,1
+300,freelancer_300,Philippines,"PHP, JavaScript",18.81,1.82,98,0.789,4.97,0.73,0.939,0.908,1
+301,freelancer_301,Bangladesh,"Pandas, PHP, HTML/CSS",25.35,7.22,104,0.621,3.96,1.03,0.401,0.732,0
+302,freelancer_302,Bangladesh,"Seaborn, Graphic Design",11.76,9.77,106,0.548,4.48,0.91,0.398,0.767,0
+303,freelancer_303,UK,"UI/UX, Django",36.7,5.64,182,0.878,5.0,0.83,0.804,0.941,1
+304,freelancer_304,India,"Machine Learning, iOS, Flask",5.0,1.96,25,0.433,4.34,2.31,0.365,0.683,0
+305,freelancer_305,Ukraine,"PowerBI, iOS",25.59,2.07,76,0.663,3.83,0.85,0.457,0.736,1
+306,freelancer_306,UK,"UI/UX, Flask, Graphic Design",20.1,3.92,40,0.326,4.35,3.18,0.341,0.629,0
+307,freelancer_307,Ukraine,"Pandas, UI/UX",16.33,2.45,144,0.823,4.03,1.92,0.651,0.793,1
+308,freelancer_308,UK,"JavaScript, WordPress",31.36,7.88,19,0.651,3.76,1.53,0.438,0.711,1
+309,freelancer_309,India,"Mobile, HTML/CSS",21.93,7.18,118,0.711,5.0,1.29,0.693,0.873,1
+310,freelancer_310,Pakistan,"Pandas, PHP, Python",7.91,5.92,90,0.762,4.64,0.03,0.725,0.877,1
+311,freelancer_311,Pakistan,"Graphic Design, Python",10.1,3.32,116,0.614,3.55,0.16,0.425,0.702,0
+312,freelancer_312,Philippines,"AWS, PowerBI",28.33,1.04,53,0.598,4.65,1.75,0.557,0.786,1
+313,freelancer_313,UK,"AWS, DevOps, Matplotlib",5.75,7.44,17,0.677,3.54,1.23,0.513,0.702,0
+314,freelancer_314,USA,"PowerBI, Matplotlib, SQL",21.64,0.83,51,0.573,3.14,1.47,0.332,0.617,0
+315,freelancer_315,UK,"Pandas, Data Science, PHP",13.34,4.46,49,0.54,4.85,1.25,0.52,0.798,1
+316,freelancer_316,UK,"HTML/CSS, Azure, Django, React",12.36,2.36,193,0.906,3.9,0.42,0.642,0.838,1
+317,freelancer_317,UK,"HTML/CSS, Data Science, JavaScript",35.43,2.21,192,0.555,4.28,2.55,0.453,0.714,0
+318,freelancer_318,Ukraine,"Mobile, NumPy, Python",10.2,1.1,66,0.951,4.06,0.84,0.773,0.862,1
+319,freelancer_319,Philippines,"Matplotlib, UI/UX, Data Science, DevOps",11.7,0.45,55,0.976,3.99,0.39,0.804,0.873,1
+320,freelancer_320,Pakistan,"React, Mobile, Data Science",20.23,1.35,182,0.583,4.13,0.05,0.485,0.757,0
+321,freelancer_321,Philippines,"Android, NumPy, Data Science",20.34,2.21,97,0.948,4.56,3.07,0.742,0.872,1
+322,freelancer_322,Philippines,"NumPy, Matplotlib",28.93,0.47,5,0.697,3.88,0.63,0.591,0.758,0
+323,freelancer_323,Philippines,"Matplotlib, SQL",6.35,4.61,9,0.375,3.94,2.72,0.273,0.61,0
+324,freelancer_324,Pakistan,"Seaborn, iOS",15.18,7.0,48,0.754,3.81,1.4,0.538,0.755,1
+325,freelancer_325,Pakistan,"NumPy, Flask",22.19,2.6,44,0.73,3.85,0.66,0.503,0.766,1
+326,freelancer_326,UK,"PowerBI, DevOps",33.07,1.54,139,0.613,4.45,2.0,0.554,0.764,1
+327,freelancer_327,Philippines,"JavaScript, NumPy",21.72,0.2,55,0.707,4.08,1.85,0.515,0.759,0
+328,freelancer_328,USA,"JavaScript, Android, Matplotlib",19.03,3.77,22,0.558,3.88,1.49,0.409,0.692,0
+329,freelancer_329,Ukraine,"iOS, WordPress",18.54,0.41,55,0.547,4.65,3.06,0.55,0.742,0
+330,freelancer_330,Ukraine,"Azure, Machine Learning, PowerBI, Matplotlib",13.2,0.36,34,0.627,4.14,1.05,0.564,0.754,1
+331,freelancer_331,Pakistan,"Machine Learning, NumPy, Node.js",30.28,7.52,198,0.782,4.01,0.51,0.593,0.805,1
+332,freelancer_332,India,"WordPress, Data Science, HTML/CSS, Node.js",25.49,3.56,100,0.722,3.75,2.46,0.571,0.716,1
+333,freelancer_333,India,"Graphic Design, NumPy, Data Science",22.51,3.61,159,0.767,3.67,0.55,0.468,0.761,1
+334,freelancer_334,India,"Node.js, PHP, iOS, Seaborn",29.23,0.91,177,0.695,4.72,1.71,0.613,0.828,0
+335,freelancer_335,Bangladesh,"Node.js, Django",20.64,9.96,31,0.913,4.1,2.01,0.73,0.83,1
+336,freelancer_336,UK,"Django, Python",37.68,0.2,111,0.827,4.99,0.49,0.776,0.928,1
+337,freelancer_337,India,"Matplotlib, Azure, iOS",23.7,1.33,76,0.892,3.47,1.01,0.61,0.774,0
+338,freelancer_338,UK,"Graphic Design, AWS",26.31,0.56,39,0.746,4.67,2.15,0.693,0.832,1
+339,freelancer_339,India,"Node.js, WordPress",15.05,1.8,88,0.48,3.86,1.6,0.329,0.661,0
+340,freelancer_340,USA,"React, PHP, WordPress",20.03,0.22,48,0.808,4.72,2.28,0.792,0.856,1
+341,freelancer_341,UK,"Data Science, DevOps, Node.js",24.1,7.78,5,0.874,4.49,0.39,0.734,0.892,1
+342,freelancer_342,India,"Azure, Pandas, Android, Node.js",21.84,0.73,17,0.92,4.35,1.08,0.674,0.879,1
+343,freelancer_343,Ukraine,"HTML/CSS, NumPy, Graphic Design",21.19,0.84,102,0.632,4.21,0.22,0.574,0.78,1
+344,freelancer_344,Pakistan,"Pandas, PowerBI",23.27,1.42,96,0.74,4.33,0.18,0.656,0.832,0
+345,freelancer_345,UK,"Graphic Design, Matplotlib",20.68,0.2,27,0.669,5.0,1.81,0.598,0.848,1
+346,freelancer_346,Ukraine,"React, Azure, JavaScript",27.31,1.25,30,0.581,3.28,1.63,0.332,0.632,0
+347,freelancer_347,Ukraine,"Seaborn, HTML/CSS, Graphic Design, Django",25.19,1.55,115,0.82,3.77,0.16,0.532,0.799,1
+348,freelancer_348,Ukraine,"PHP, Azure, SQL",7.84,1.8,102,0.892,3.48,2.34,0.48,0.748,0
+349,freelancer_349,Bangladesh,"Machine Learning, PHP",35.29,1.0,95,0.696,4.85,0.22,0.724,0.873,1
+350,freelancer_350,Pakistan,"AWS, JavaScript",5.0,0.93,31,0.781,3.37,1.21,0.538,0.72,0
+351,freelancer_351,Pakistan,"Matplotlib, Machine Learning, Mobile",12.16,0.2,10,0.719,4.46,1.76,0.598,0.807,1
+352,freelancer_352,Philippines,"Graphic Design, UI/UX, Flask",20.99,2.02,94,0.611,4.7,1.65,0.478,0.798,1
+353,freelancer_353,Bangladesh,"Mobile, React, NumPy",25.66,1.93,171,0.72,4.39,1.09,0.58,0.813,1
+354,freelancer_354,Ukraine,"Django, Graphic Design, NumPy",16.53,0.88,195,0.687,3.7,1.17,0.55,0.724,0
+355,freelancer_355,Pakistan,"Data Science, Flask, HTML/CSS",23.63,7.04,151,0.492,4.0,0.56,0.375,0.701,0
+356,freelancer_356,Pakistan,"JavaScript, iOS",7.67,0.54,148,0.918,4.52,0.63,0.783,0.906,1
+357,freelancer_357,Ukraine,"iOS, DevOps",29.67,2.21,178,0.809,4.3,1.74,0.609,0.821,1
+358,freelancer_358,Ukraine,"Seaborn, Python, Android",27.92,1.32,67,0.807,3.31,1.79,0.565,0.711,0
+359,freelancer_359,India,"Pandas, Matplotlib, NumPy, Android",35.41,0.2,121,0.898,4.5,1.26,0.844,0.884,1
+360,freelancer_360,India,"Django, AWS, JavaScript",34.13,0.36,51,0.468,4.3,1.73,0.398,0.702,0
+361,freelancer_361,UK,"Django, WordPress",40.04,2.96,146,0.622,4.88,1.54,0.541,0.824,0
+362,freelancer_362,UK,"Data Science, PowerBI, Graphic Design",14.36,0.21,108,0.784,4.17,0.35,0.624,0.826,1
+363,freelancer_363,UK,"HTML/CSS, Machine Learning",9.8,2.85,40,0.77,4.44,0.06,0.663,0.857,1
+364,freelancer_364,India,"Azure, SQL, Python, Seaborn",34.23,2.24,85,0.793,4.9,1.33,0.778,0.89,1
+365,freelancer_365,Ukraine,"Data Science, NumPy",21.18,8.06,195,0.762,5.0,3.24,0.64,0.852,1
+366,freelancer_366,UK,"Django, PHP, NumPy, JavaScript",17.43,0.33,113,0.6,3.9,0.18,0.464,0.736,1
+367,freelancer_367,Pakistan,"Python, Pandas",18.13,1.15,19,0.781,3.82,1.61,0.62,0.761,1
+368,freelancer_368,India,"SQL, Matplotlib, Flask",22.67,1.12,146,0.327,4.12,1.74,0.266,0.633,0
+369,freelancer_369,UK,"Machine Learning, HTML/CSS, Seaborn",27.65,0.98,183,0.523,3.65,0.47,0.382,0.675,0
+370,freelancer_370,Pakistan,"WordPress, Python",10.35,2.44,143,0.974,4.74,1.18,1.012,0.939,1
+371,freelancer_371,UK,"DevOps, NumPy, WordPress",25.63,0.9,52,0.833,4.56,2.03,0.675,0.853,1
+372,freelancer_372,USA,"iOS, Data Science, Machine Learning",22.37,0.78,7,0.698,4.22,1.99,0.566,0.769,1
+373,freelancer_373,Ukraine,"SQL, Python, iOS",17.15,0.2,194,0.797,4.27,2.09,0.71,0.807,0
+374,freelancer_374,Ukraine,"JavaScript, Mobile, Node.js",15.6,0.2,55,0.746,4.74,1.34,0.651,0.856,1
+375,freelancer_375,UK,"Matplotlib, Machine Learning, Graphic Design",13.26,2.55,164,0.794,3.85,1.02,0.599,0.781,1
+376,freelancer_376,USA,"Django, UI/UX",18.88,7.31,20,0.674,4.58,1.66,0.507,0.807,1
+377,freelancer_377,UK,"NumPy, Machine Learning, Mobile, Matplotlib",21.56,3.08,30,0.78,4.5,1.01,0.658,0.848,1
+378,freelancer_378,Philippines,"Machine Learning, iOS, PHP",21.19,0.32,159,0.596,4.17,1.32,0.484,0.741,0
+379,freelancer_379,Philippines,"React, Python",26.74,1.39,72,0.524,3.89,1.45,0.397,0.682,0
+380,freelancer_380,Ukraine,"SQL, PowerBI, Flask",24.1,0.21,146,0.85,4.73,0.84,0.663,0.901,1
+381,freelancer_381,Bangladesh,"Graphic Design, JavaScript, AWS",25.68,0.87,121,0.893,3.7,0.48,0.626,0.81,1
+382,freelancer_382,Philippines,"Matplotlib, Data Science, JavaScript, iOS",16.13,4.02,6,0.624,4.24,2.41,0.559,0.737,0
+383,freelancer_383,Philippines,"NumPy, Matplotlib, WordPress, Android",5.0,1.78,171,0.77,5.0,0.97,0.644,0.9,1
+384,freelancer_384,UK,"Matplotlib, AWS",21.3,1.14,7,0.526,4.7,2.98,0.488,0.742,0
+385,freelancer_385,India,"Azure, Django",26.45,0.68,74,0.698,3.72,0.67,0.484,0.74,1
+386,freelancer_386,India,"Android, Mobile, JavaScript",17.79,1.87,49,0.539,5.0,1.13,0.539,0.816,1
+387,freelancer_387,USA,"PHP, AWS",8.38,0.47,30,0.559,4.85,1.7,0.438,0.795,0
+388,freelancer_388,India,"Graphic Design, Django",21.22,0.74,154,0.79,5.0,0.5,0.79,0.917,1
+389,freelancer_389,Pakistan,"Data Science, JavaScript, PowerBI",15.01,5.28,110,0.446,3.99,0.43,0.362,0.686,1
+390,freelancer_390,Bangladesh,"SQL, PowerBI",14.32,10.82,111,0.475,4.35,0.44,0.444,0.736,0
+391,freelancer_391,Philippines,"Android, DevOps",22.72,0.2,15,0.799,3.75,0.1,0.541,0.79,0
+392,freelancer_392,Bangladesh,"Flask, Android, PHP",26.62,0.26,26,0.815,3.9,1.27,0.608,0.789,0
+393,freelancer_393,Pakistan,"Django, Graphic Design, WordPress",20.13,3.85,74,0.608,4.69,3.06,0.545,0.767,0
+394,freelancer_394,Philippines,"SQL, DevOps",19.92,0.88,110,0.928,4.58,0.92,0.851,0.91,1
+395,freelancer_395,USA,"SQL, Data Science, JavaScript",26.85,2.25,193,0.787,3.74,0.72,0.54,0.773,0
+396,freelancer_396,Pakistan,"Flask, Django, HTML/CSS, NumPy",24.96,6.13,52,0.738,4.1,1.22,0.572,0.785,1
+397,freelancer_397,Pakistan,"Graphic Design, Pandas",24.15,7.33,123,0.504,4.3,0.54,0.39,0.739,1
+398,freelancer_398,Bangladesh,"React, Python",17.43,0.76,73,0.672,4.2,1.64,0.59,0.764,0
+399,freelancer_399,UK,"Matplotlib, WordPress, PHP",31.49,0.2,19,0.768,4.78,0.62,0.685,0.882,1
+400,freelancer_400,Bangladesh,"AWS, React, Node.js",20.57,0.2,55,0.747,4.8,1.44,0.796,0.861,1
+401,freelancer_401,Ukraine,"Seaborn, Mobile",9.65,5.76,50,0.691,4.67,0.35,0.548,0.848,1
+402,freelancer_402,Bangladesh,"Flask, HTML/CSS, iOS",20.81,2.16,146,0.867,4.24,0.35,0.692,0.863,1
+403,freelancer_403,India,"Machine Learning, Data Science, DevOps",15.3,0.98,73,0.703,4.66,1.06,0.655,0.837,1
+404,freelancer_404,Pakistan,"PowerBI, UI/UX, Machine Learning, SQL",19.7,0.81,109,0.687,3.52,0.23,0.491,0.723,0
+405,freelancer_405,Bangladesh,"SQL, Azure, Node.js, Flask",25.85,1.84,140,0.704,3.64,1.52,0.429,0.716,0
+406,freelancer_406,Pakistan,"SQL, Mobile, Azure",23.13,5.3,97,0.803,4.15,0.37,0.615,0.83,1
+407,freelancer_407,Ukraine,"Pandas, DevOps",22.64,8.09,184,0.636,3.93,2.36,0.462,0.708,0
+408,freelancer_408,India,"Android, WordPress",22.25,5.49,71,0.879,4.28,0.1,0.714,0.877,1
+409,freelancer_409,Pakistan,"iOS, Django",22.82,0.28,23,0.915,4.16,1.08,0.759,0.856,1
+410,freelancer_410,Bangladesh,"NumPy, Flask, Matplotlib",29.43,0.2,35,0.702,4.6,0.04,0.539,0.851,0
+411,freelancer_411,Pakistan,"Django, UI/UX, Data Science, Mobile",21.33,2.72,96,0.464,5.0,1.6,0.413,0.78,1
+412,freelancer_412,Philippines,"Mobile, iOS, JavaScript",19.59,0.41,184,0.56,4.71,1.57,0.517,0.783,0
+413,freelancer_413,Ukraine,"SQL, PHP",22.59,2.05,5,0.963,4.14,2.6,0.836,0.841,1
+414,freelancer_414,India,"Pandas, React",19.04,1.53,136,0.3,3.62,0.98,0.206,0.584,0
+415,freelancer_415,UK,"SQL, NumPy",22.0,2.32,119,0.829,3.92,1.16,0.674,0.798,1
+416,freelancer_416,Pakistan,"PHP, PowerBI",19.66,0.36,128,0.396,3.95,2.15,0.326,0.63,0
+417,freelancer_417,Bangladesh,"iOS, Data Science",21.24,0.44,151,0.593,4.32,0.33,0.409,0.776,1
+418,freelancer_418,India,"WordPress, Machine Learning, SQL",12.88,6.0,8,0.862,4.2,1.74,0.633,0.829,0
+419,freelancer_419,Bangladesh,"AWS, NumPy, Azure",15.67,1.29,47,0.519,4.54,2.72,0.385,0.727,0
+420,freelancer_420,Bangladesh,"AWS, NumPy",23.97,0.97,38,0.697,4.63,3.19,0.647,0.79,1
+421,freelancer_421,Pakistan,"Node.js, DevOps",26.69,2.39,19,0.963,4.63,1.79,0.856,0.911,1
+422,freelancer_422,Bangladesh,"React, PowerBI",17.67,0.99,147,0.769,3.73,0.69,0.527,0.766,1
+423,freelancer_423,Pakistan,"Flask, Matplotlib, Graphic Design",18.18,0.2,172,0.571,5.0,0.99,0.578,0.83,1
+424,freelancer_424,UK,"PHP, UI/UX, NumPy",16.47,0.32,33,0.735,4.04,0.37,0.547,0.794,0
+425,freelancer_425,Philippines,"PHP, Machine Learning, SQL",19.46,3.47,93,0.575,5.0,0.07,0.501,0.85,1
+426,freelancer_426,Bangladesh,"NumPy, Mobile, Android, Graphic Design",14.39,2.67,200,0.829,4.07,0.49,0.622,0.828,1
+427,freelancer_427,Bangladesh,"Flask, WordPress, Seaborn",20.2,1.28,138,0.901,4.6,1.03,0.825,0.901,1
+428,freelancer_428,Bangladesh,"Django, iOS, DevOps",31.33,3.14,134,0.766,5.0,0.83,0.758,0.902,1
+429,freelancer_429,USA,"Azure, HTML/CSS, Python",21.3,2.59,142,0.75,5.0,2.27,0.736,0.867,1
+430,freelancer_430,USA,"Python, Graphic Design, HTML/CSS",33.93,0.52,125,0.512,3.7,1.87,0.373,0.649,0
+431,freelancer_431,India,"Node.js, Machine Learning",19.25,4.75,115,0.86,5.0,1.35,0.767,0.924,1
+432,freelancer_432,Philippines,"Python, UI/UX, Machine Learning",16.88,2.08,71,0.644,4.9,0.83,0.542,0.848,1
+433,freelancer_433,Philippines,"iOS, Flask, Android, Mobile",36.77,1.96,170,0.735,3.78,2.52,0.441,0.723,1
+434,freelancer_434,USA,"Matplotlib, Django, Mobile",20.92,1.2,195,0.873,3.97,1.03,0.643,0.822,1
+435,freelancer_435,India,"NumPy, Android, Node.js, Django",27.1,1.22,6,0.685,4.07,0.56,0.592,0.776,0
+436,freelancer_436,USA,"Matplotlib, Node.js, JavaScript",24.31,2.38,56,0.909,4.31,0.18,0.666,0.889,1
+437,freelancer_437,UK,"React, UI/UX, Android",18.96,0.52,138,0.781,4.36,1.3,0.616,0.827,0
+438,freelancer_438,India,"Node.js, PHP",20.91,0.51,146,0.707,3.61,0.96,0.468,0.726,1
+439,freelancer_439,Philippines,"Flask, UI/UX",26.74,2.31,160,0.622,4.07,0.47,0.462,0.756,1
+440,freelancer_440,Philippines,"iOS, Node.js",16.32,0.54,76,0.707,4.24,1.12,0.589,0.791,1
+441,freelancer_441,USA,"JavaScript, NumPy",11.94,1.99,125,0.948,3.63,0.46,0.659,0.822,1
+442,freelancer_442,UK,"PowerBI, React, UI/UX",5.06,1.48,141,0.818,3.85,2.03,0.654,0.769,0
+443,freelancer_443,USA,"JavaScript, Python",25.81,4.81,190,0.882,4.41,0.03,0.733,0.893,1
+444,freelancer_444,Ukraine,"Node.js, Android, NumPy",21.03,0.44,190,0.787,4.39,1.0,0.589,0.838,1
+445,freelancer_445,Pakistan,"Python, UI/UX, JavaScript",21.12,3.87,123,0.503,5.0,1.44,0.496,0.797,0
+446,freelancer_446,Pakistan,"Data Science, WordPress, PHP",5.0,0.87,93,0.631,4.14,1.02,0.476,0.756,0
+447,freelancer_447,UK,"Android, AWS",5.0,20.04,82,0.708,3.73,1.12,0.583,0.736,1
+448,freelancer_448,Bangladesh,"PHP, Mobile",26.52,1.76,93,0.878,4.07,0.18,0.649,0.851,1
+449,freelancer_449,Bangladesh,"AWS, Data Science",17.6,1.2,14,0.918,4.91,0.98,0.928,0.942,1
+450,freelancer_450,Pakistan,"Python, DevOps",29.97,1.4,160,0.657,4.99,0.92,0.562,0.86,0
+451,freelancer_451,Pakistan,"Flask, PHP",18.97,1.69,45,0.966,3.92,0.09,0.634,0.867,1
+452,freelancer_452,Bangladesh,"iOS, PowerBI, Flask",17.44,2.37,139,0.538,4.42,2.45,0.513,0.725,0
+453,freelancer_453,India,"Django, React, AWS, Mobile",26.43,15.34,113,0.771,4.7,2.05,0.713,0.846,1
+454,freelancer_454,Bangladesh,"NumPy, Pandas, Node.js",18.36,2.18,191,0.524,4.99,0.59,0.541,0.82,1
+455,freelancer_455,USA,"iOS, Graphic Design",12.71,2.49,52,0.674,4.18,1.92,0.474,0.757,1
+456,freelancer_456,India,"PowerBI, JavaScript",14.48,2.14,176,0.83,4.88,0.81,0.731,0.911,1
+457,freelancer_457,USA,"Flask, NumPy, Machine Learning",12.84,0.63,111,0.622,3.9,0.23,0.516,0.742,0
+458,freelancer_458,Pakistan,"Mobile, iOS",12.59,2.22,35,0.629,3.54,0.93,0.404,0.691,0
+459,freelancer_459,India,"Django, WordPress",15.98,1.39,155,0.874,5.0,0.43,0.851,0.947,1
+460,freelancer_460,USA,"Graphic Design, Data Science, Pandas",31.87,0.92,14,0.863,4.47,1.99,0.72,0.854,1
+461,freelancer_461,USA,"Data Science, Matplotlib",13.64,1.22,158,0.918,3.79,0.2,0.656,0.834,1
+462,freelancer_462,India,"Pandas, Android, Data Science",20.41,0.51,154,0.554,4.39,2.38,0.47,0.729,0
+463,freelancer_463,UK,"Graphic Design, Machine Learning",7.01,6.78,130,0.831,4.4,1.75,0.682,0.84,1
+464,freelancer_464,Ukraine,"Graphic Design, Data Science",26.95,0.2,52,0.717,4.39,1.68,0.691,0.8,1
+465,freelancer_465,Bangladesh,"Flask, Machine Learning",15.58,2.14,174,0.872,3.93,3.04,0.649,0.777,0
+466,freelancer_466,Philippines,"Pandas, Graphic Design",32.46,2.22,174,0.725,4.49,0.14,0.564,0.845,1
+467,freelancer_467,USA,"Pandas, UI/UX, PHP",15.61,1.52,141,0.822,4.82,0.6,0.725,0.906,1
+468,freelancer_468,Bangladesh,"PHP, Matplotlib",5.83,0.98,200,0.452,4.57,2.36,0.404,0.714,0
+469,freelancer_469,Ukraine,"Graphic Design, Mobile",16.84,2.1,149,0.883,4.39,1.37,0.767,0.865,1
+470,freelancer_470,Philippines,"Python, Mobile",11.67,3.72,67,0.76,4.43,0.73,0.688,0.839,0
+471,freelancer_471,Bangladesh,"WordPress, PHP",9.2,1.95,63,0.712,4.29,1.46,0.609,0.792,1
+472,freelancer_472,Pakistan,"Python, Android, PowerBI, Mobile",12.44,5.63,127,0.834,4.25,1.21,0.71,0.835,1
+473,freelancer_473,Philippines,"Machine Learning, SQL",15.78,0.25,124,0.711,4.88,1.99,0.615,0.846,1
+474,freelancer_474,Ukraine,"UI/UX, iOS",14.96,0.5,119,0.767,5.0,1.18,0.648,0.895,1
+475,freelancer_475,Bangladesh,"iOS, NumPy",16.25,7.96,15,0.746,5.0,2.39,0.769,0.863,1
+476,freelancer_476,USA,"SQL, Machine Learning, Python",13.21,0.25,14,0.779,4.18,0.87,0.55,0.815,1
+477,freelancer_477,Philippines,"SQL, Pandas",35.88,0.58,70,0.489,4.81,1.83,0.455,0.764,1
+478,freelancer_478,Pakistan,"Python, Django, SQL",15.55,2.35,126,0.499,4.07,0.66,0.396,0.709,0
+479,freelancer_479,India,"Matplotlib, UI/UX",10.8,1.38,70,0.915,3.62,0.08,0.59,0.817,1
+480,freelancer_480,USA,"Azure, Matplotlib, Flask",35.6,0.2,129,0.853,4.48,1.34,0.736,0.865,1
+481,freelancer_481,Pakistan,"Node.js, Mobile, WordPress, UI/UX",20.21,1.58,151,0.63,3.71,0.68,0.497,0.715,0
+482,freelancer_482,Pakistan,"PHP, Pandas, iOS",34.91,3.17,169,0.463,3.81,1.5,0.326,0.651,0
+483,freelancer_483,Philippines,"PowerBI, Mobile, DevOps",5.0,0.31,5,0.711,3.67,3.03,0.475,0.692,0
+484,freelancer_484,Bangladesh,"Node.js, PHP, Mobile",21.81,1.66,146,0.552,3.11,0.03,0.362,0.635,0
+485,freelancer_485,India,"Pandas, Graphic Design",11.08,0.98,76,0.604,3.6,1.03,0.414,0.687,0
+486,freelancer_486,USA,"DevOps, Machine Learning, HTML/CSS",18.13,4.52,11,0.74,4.88,0.28,0.796,0.89,1
+487,freelancer_487,USA,"Seaborn, Python",22.63,3.89,184,0.84,3.98,0.61,0.679,0.82,1
+488,freelancer_488,Bangladesh,"iOS, PHP, HTML/CSS",14.24,7.87,197,0.471,3.58,1.79,0.317,0.623,0
+489,freelancer_489,India,"UI/UX, Mobile, Pandas",29.05,1.32,181,0.941,4.75,1.51,0.739,0.922,1
+490,freelancer_490,Philippines,"WordPress, Azure, AWS, iOS",19.88,4.9,105,0.755,4.26,1.92,0.593,0.795,1
+491,freelancer_491,USA,"JavaScript, Data Science, iOS",5.0,0.68,190,0.432,4.46,1.53,0.408,0.711,0
+492,freelancer_492,India,"Pandas, UI/UX, SQL",10.0,2.17,152,0.651,3.32,0.19,0.388,0.689,0
+493,freelancer_493,Philippines,"Android, SQL, PowerBI, Azure",21.4,0.3,150,0.46,3.93,0.45,0.308,0.684,0
+494,freelancer_494,Philippines,"JavaScript, iOS",6.07,2.0,97,0.913,4.21,0.66,0.752,0.869,1
+495,freelancer_495,Ukraine,"HTML/CSS, SQL, Seaborn",23.74,1.14,79,0.883,3.93,1.78,0.573,0.806,1
+496,freelancer_496,USA,"iOS, NumPy",23.21,4.62,128,0.918,3.13,1.55,0.585,0.735,0
+497,freelancer_497,Bangladesh,"SQL, Pandas",17.39,4.96,133,0.962,4.78,0.11,0.791,0.96,1
+498,freelancer_498,UK,"React, iOS, PowerBI",18.6,2.83,161,0.492,4.35,0.12,0.433,0.748,1
+499,freelancer_499,USA,"JavaScript, NumPy, WordPress",18.45,0.38,138,0.701,4.66,2.88,0.582,0.8,0
+500,freelancer_500,Ukraine,"React, DevOps, Python",17.37,0.26,38,0.772,4.0,3.23,0.562,0.745,0
+501,freelancer_501,Pakistan,"Data Science, Node.js",27.82,5.62,117,0.844,3.76,1.71,0.67,0.775,1
+502,freelancer_502,Pakistan,"Azure, Django, HTML/CSS, NumPy",22.74,4.76,115,0.752,3.83,2.86,0.518,0.727,1
+503,freelancer_503,Philippines,"Machine Learning, Mobile",20.37,0.31,132,0.733,4.26,0.37,0.591,0.818,1
+504,freelancer_504,UK,"SQL, Python",20.62,4.88,33,0.789,3.04,1.58,0.49,0.679,0
+505,freelancer_505,Ukraine,"Python, Seaborn, Flask",20.63,3.55,37,0.844,4.1,0.21,0.569,0.842,1
+506,freelancer_506,USA,"JavaScript, SQL",26.82,1.18,186,0.736,4.67,0.21,0.57,0.867,1
+507,freelancer_507,Pakistan,"Data Science, Node.js, HTML/CSS",22.39,0.85,52,0.825,4.38,0.57,0.621,0.859,1
+508,freelancer_508,Pakistan,"Node.js, Android, JavaScript",7.97,0.2,91,0.924,4.42,1.14,0.73,0.887,1
+509,freelancer_509,USA,"Flask, Android, SQL",10.66,2.84,133,0.55,4.17,1.66,0.489,0.718,0
+510,freelancer_510,Ukraine,"WordPress, Android",19.49,0.61,188,0.843,3.88,0.43,0.699,0.813,1
+511,freelancer_511,India,"Android, Matplotlib",13.82,0.45,54,0.883,3.05,1.43,0.621,0.716,0
+512,freelancer_512,Philippines,"UI/UX, iOS",18.05,0.53,52,0.343,4.27,0.93,0.286,0.671,0
+513,freelancer_513,USA,"NumPy, PowerBI",18.22,0.53,96,0.932,4.24,0.4,0.81,0.884,1
+514,freelancer_514,India,"Seaborn, UI/UX, PHP",22.27,0.85,150,0.342,4.46,0.17,0.337,0.707,0
+515,freelancer_515,Philippines,"HTML/CSS, AWS, iOS",33.01,1.68,40,0.788,4.17,2.0,0.593,0.795,1
+516,freelancer_516,UK,"Graphic Design, AWS",35.7,8.03,58,0.796,3.81,1.35,0.543,0.771,1
+517,freelancer_517,Bangladesh,"PowerBI, PHP, JavaScript, React",25.15,1.04,173,0.803,4.71,0.42,0.603,0.891,1
+518,freelancer_518,Philippines,"NumPy, AWS, DevOps, Machine Learning",19.75,1.14,40,0.557,4.29,1.0,0.544,0.747,0
+519,freelancer_519,UK,"WordPress, DevOps",19.64,0.7,29,0.532,4.71,1.41,0.504,0.776,0
+520,freelancer_520,Bangladesh,"AWS, iOS",24.3,1.89,156,0.827,4.67,0.77,0.675,0.888,1
+521,freelancer_521,Pakistan,"Data Science, Matplotlib, NumPy",25.46,3.52,14,0.498,3.91,0.76,0.325,0.689,0
+522,freelancer_522,Pakistan,"iOS, Graphic Design",10.23,0.31,181,0.6,4.94,0.98,0.604,0.834,1
+523,freelancer_523,Pakistan,"Pandas, NumPy",31.9,3.2,154,0.632,4.64,0.52,0.532,0.821,1
+524,freelancer_524,Philippines,"SQL, PowerBI",22.81,0.22,92,0.64,5.0,2.19,0.678,0.83,1
+525,freelancer_525,India,"NumPy, Graphic Design",23.38,1.47,48,0.715,3.56,0.66,0.433,0.729,0
+526,freelancer_526,Bangladesh,"UI/UX, Pandas",13.82,2.91,58,0.959,4.74,1.23,0.911,0.932,1
+527,freelancer_527,Pakistan,"PowerBI, SQL, DevOps",19.69,1.04,53,0.462,4.17,0.72,0.33,0.706,0
+528,freelancer_528,Ukraine,"Android, Pandas",6.62,2.22,149,0.808,4.09,0.49,0.603,0.823,1
+529,freelancer_529,USA,"UI/UX, HTML/CSS, JavaScript",26.99,0.93,179,0.647,3.96,0.43,0.414,0.753,1
+530,freelancer_530,Bangladesh,"HTML/CSS, Azure, Machine Learning, Seaborn",24.49,3.42,11,0.401,4.87,2.88,0.384,0.719,1
+531,freelancer_531,Bangladesh,"Pandas, WordPress",35.2,3.42,81,0.798,4.29,0.23,0.653,0.847,1
+532,freelancer_532,India,"React, PowerBI, Django",26.31,1.86,107,0.76,3.95,1.97,0.495,0.761,1
+533,freelancer_533,UK,"WordPress, React",26.88,1.13,151,0.54,4.41,0.83,0.445,0.757,1
+534,freelancer_534,India,"UI/UX, Node.js",18.93,0.2,34,0.698,5.0,2.62,0.656,0.842,1
+535,freelancer_535,Pakistan,"Mobile, Python, UI/UX, PowerBI",13.43,1.37,142,0.91,3.64,1.08,0.606,0.797,1
+536,freelancer_536,USA,"Azure, NumPy, Node.js",25.1,1.36,60,0.789,4.25,0.06,0.669,0.842,1
+537,freelancer_537,USA,"Python, NumPy, HTML/CSS",10.64,1.07,51,0.729,4.07,1.49,0.57,0.773,1
+538,freelancer_538,Ukraine,"SQL, Matplotlib, WordPress",22.49,0.2,124,0.79,4.4,0.86,0.569,0.843,1
+539,freelancer_539,Ukraine,"Data Science, AWS, Python",21.36,0.52,153,0.781,4.19,2.91,0.659,0.776,1
+540,freelancer_540,Pakistan,"Pandas, Machine Learning",25.9,5.84,53,0.591,3.76,0.47,0.405,0.711,0
+541,freelancer_541,USA,"Azure, NumPy",18.48,0.55,116,0.751,4.31,2.01,0.63,0.797,0
+542,freelancer_542,India,"iOS, PHP, Data Science",14.95,6.19,56,0.927,4.48,0.61,0.77,0.905,1
+543,freelancer_543,Philippines,"JavaScript, PHP",28.63,0.58,15,0.492,5.0,0.49,0.47,0.813,1
+544,freelancer_544,India,"Pandas, Machine Learning, Android",15.02,0.87,163,0.36,4.24,0.75,0.342,0.678,0
+545,freelancer_545,Philippines,"Data Science, Machine Learning",22.75,0.62,13,0.649,4.57,3.6,0.572,0.758,1
+546,freelancer_546,Pakistan,"Python, Data Science",13.88,0.68,32,0.501,4.99,1.73,0.495,0.79,1
+547,freelancer_547,USA,"WordPress, Data Science, Node.js",16.1,4.03,99,0.877,4.58,1.73,0.62,0.876,1
+548,freelancer_548,Ukraine,"Seaborn, WordPress, Python",22.58,8.13,136,0.68,4.22,0.5,0.544,0.792,0
+549,freelancer_549,Bangladesh,"React, Flask, Node.js",18.69,0.2,45,0.664,3.79,1.44,0.449,0.72,1
+550,freelancer_550,Ukraine,"AWS, Mobile, SQL",9.18,0.25,61,0.488,3.83,1.71,0.318,0.658,0
+551,freelancer_551,UK,"Android, Flask",5.19,0.5,96,0.863,4.36,1.35,0.764,0.855,1
+552,freelancer_552,Bangladesh,"Django, iOS, JavaScript",16.17,1.7,197,0.809,4.1,1.99,0.604,0.794,1
+553,freelancer_553,Philippines,"Pandas, Data Science, DevOps, JavaScript",28.2,0.93,199,0.681,3.68,1.45,0.405,0.714,0
+554,freelancer_554,India,"Mobile, Graphic Design, Flask",29.03,2.87,85,0.442,4.99,1.85,0.416,0.766,1
+555,freelancer_555,India,"Python, iOS",26.31,4.21,200,0.806,3.92,0.28,0.645,0.808,1
+556,freelancer_556,Ukraine,"Mobile, UI/UX, React, Azure",19.7,0.7,16,0.551,3.55,0.01,0.366,0.683,0
+557,freelancer_557,India,"AWS, JavaScript, Machine Learning, HTML/CSS",5.77,2.37,114,0.55,3.83,0.4,0.439,0.706,0
+558,freelancer_558,Ukraine,"PHP, Flask, iOS",33.87,1.89,191,0.82,4.38,0.1,0.78,0.867,1
+559,freelancer_559,Ukraine,"Graphic Design, HTML/CSS, JavaScript, React",9.94,1.18,141,0.556,4.45,2.28,0.517,0.738,1
+560,freelancer_560,India,"WordPress, UI/UX, Data Science",23.23,0.24,59,0.911,4.34,3.53,0.785,0.826,1
+561,freelancer_561,UK,"Data Science, Azure, Seaborn, UI/UX",5.0,2.87,140,0.747,4.2,1.91,0.56,0.785,1
+562,freelancer_562,Pakistan,"Django, PHP",16.68,1.15,135,0.714,4.25,1.1,0.516,0.796,1
+563,freelancer_563,India,"Machine Learning, Azure",14.28,3.02,43,0.648,3.95,2.89,0.444,0.704,0
+564,freelancer_564,Philippines,"DevOps, Seaborn, Android",11.94,1.92,49,0.842,4.14,0.31,0.643,0.844,1
+565,freelancer_565,USA,"UI/UX, Graphic Design",14.27,1.01,78,0.865,3.73,2.17,0.644,0.77,1
+566,freelancer_566,Ukraine,"AWS, Django, iOS",17.15,0.84,191,0.549,4.97,0.98,0.501,0.819,1
+567,freelancer_567,UK,"Graphic Design, Django, Machine Learning",14.27,7.25,88,0.775,4.55,2.51,0.664,0.822,1
+568,freelancer_568,Ukraine,"Flask, iOS, Node.js",24.3,3.43,116,0.777,4.8,1.97,0.751,0.86,0
+569,freelancer_569,Philippines,"Python, NumPy, Seaborn, Data Science",25.1,3.01,84,0.782,3.94,1.8,0.628,0.771,1
+570,freelancer_570,Ukraine,"Node.js, Python, UI/UX",14.86,1.97,88,0.557,3.4,2.43,0.339,0.62,0
+571,freelancer_571,Philippines,"WordPress, AWS, PHP",11.73,0.31,140,0.783,3.98,1.15,0.54,0.789,0
+572,freelancer_572,Ukraine,"Data Science, PHP",25.87,8.91,182,0.347,4.69,1.37,0.259,0.71,0
+573,freelancer_573,India,"PHP, PowerBI",17.74,0.25,34,0.688,5.0,3.12,0.569,0.828,1
+574,freelancer_574,USA,"UI/UX, Python",20.86,0.32,56,0.375,3.65,2.88,0.253,0.575,0
+575,freelancer_575,India,"Data Science, DevOps, Graphic Design",20.26,1.78,128,0.582,4.53,0.43,0.565,0.793,0
+576,freelancer_576,Ukraine,"UI/UX, Android, Machine Learning",25.26,0.74,99,0.763,4.65,2.19,0.676,0.835,1
+577,freelancer_577,Philippines,"WordPress, AWS",17.87,0.38,46,0.842,3.95,2.43,0.597,0.781,1
+578,freelancer_578,Pakistan,"Python, Graphic Design",35.35,1.72,92,0.928,3.64,1.6,0.593,0.793,1
+579,freelancer_579,UK,"Graphic Design, JavaScript, UI/UX",25.75,1.91,42,0.986,4.09,0.7,0.759,0.881,1
+580,freelancer_580,Ukraine,"Graphic Design, Data Science, DevOps, PHP",34.92,0.2,55,0.928,3.61,0.13,0.613,0.819,0
+581,freelancer_581,Pakistan,"Graphic Design, DevOps, JavaScript, Python",22.58,4.28,186,0.531,3.92,0.74,0.471,0.702,1
+582,freelancer_582,Ukraine,"SQL, PowerBI, Mobile",22.2,5.38,86,0.854,3.88,1.7,0.707,0.792,0
+583,freelancer_583,UK,"iOS, Django, UI/UX",20.9,2.56,99,0.793,5.0,0.09,0.756,0.926,1
+584,freelancer_584,India,"JavaScript, NumPy",15.9,0.97,150,0.783,4.24,1.5,0.659,0.81,0
+585,freelancer_585,India,"Data Science, NumPy, Machine Learning",15.3,1.12,65,0.744,4.1,0.4,0.576,0.804,0
+586,freelancer_586,Ukraine,"AWS, Pandas, React, Data Science",19.18,0.2,74,0.369,4.2,0.33,0.287,0.685,0
+587,freelancer_587,UK,"AWS, PowerBI, Matplotlib",28.34,0.41,170,0.767,4.05,1.49,0.595,0.784,1
+588,freelancer_588,USA,"Android, Seaborn, DevOps",22.08,3.98,84,0.815,4.67,0.23,0.653,0.894,1
+589,freelancer_589,USA,"Flask, Seaborn, Pandas",18.21,1.95,70,0.719,4.15,1.9,0.557,0.77,1
+590,freelancer_590,Ukraine,"iOS, AWS",5.0,1.3,180,0.753,4.78,1.04,0.802,0.869,1
+591,freelancer_591,Ukraine,"SQL, Graphic Design, Data Science",10.44,13.0,153,0.954,4.97,2.1,1.002,0.939,1
+592,freelancer_592,Ukraine,"Machine Learning, Pandas",12.45,0.84,174,0.775,4.46,1.87,0.605,0.824,1
+593,freelancer_593,India,"PHP, Graphic Design, Node.js",18.95,0.57,85,0.814,4.23,2.85,0.698,0.793,0
+594,freelancer_594,India,"AWS, HTML/CSS, React, Python",24.25,4.81,68,0.574,4.26,1.37,0.36,0.742,0
+595,freelancer_595,Pakistan,"UI/UX, Azure",15.14,2.4,76,0.706,4.67,0.95,0.613,0.842,1
+596,freelancer_596,Philippines,"WordPress, Flask",25.4,2.69,184,0.871,4.48,1.29,0.769,0.872,1
+597,freelancer_597,India,"SQL, HTML/CSS",24.21,0.31,149,0.647,4.35,3.1,0.524,0.743,0
+598,freelancer_598,UK,"Android, Graphic Design, PowerBI",17.87,1.25,54,0.577,4.38,0.59,0.468,0.772,0
+599,freelancer_599,USA,"JavaScript, UI/UX, Python, DevOps",18.13,0.8,194,0.82,4.34,0.89,0.655,0.847,1
+600,freelancer_600,USA,"Matplotlib, Flask",26.69,1.64,132,0.808,4.81,1.35,0.64,0.885,1
+601,freelancer_601,Ukraine,"NumPy, HTML/CSS, Flask",26.59,1.07,31,0.589,3.14,1.2,0.347,0.628,0
+602,freelancer_602,Pakistan,"Pandas, DevOps",26.85,4.11,24,0.964,4.08,1.12,0.676,0.864,1
+603,freelancer_603,Ukraine,"Machine Learning, Data Science",18.82,3.2,45,0.542,4.46,0.27,0.439,0.775,1
+604,freelancer_604,USA,"SQL, React, WordPress",23.4,1.18,39,0.922,4.48,0.97,0.92,0.896,1
+605,freelancer_605,USA,"Python, JavaScript, HTML/CSS",13.21,0.2,111,0.648,4.25,2.93,0.498,0.736,0
+606,freelancer_606,Philippines,"Graphic Design, Seaborn, iOS, JavaScript",18.05,3.75,8,0.735,4.87,0.12,0.586,0.891,1
+607,freelancer_607,Bangladesh,"Matplotlib, Machine Learning, HTML/CSS",19.32,0.47,93,0.784,4.24,1.37,0.636,0.813,1
+608,freelancer_608,UK,"PowerBI, Graphic Design, JavaScript",5.0,4.5,49,0.698,4.33,0.53,0.565,0.81,0
+609,freelancer_609,Philippines,"React, HTML/CSS",26.63,0.47,66,0.791,4.06,1.96,0.527,0.784,1
+610,freelancer_610,Ukraine,"Android, Django, JavaScript",15.29,0.39,175,0.822,4.61,1.37,0.604,0.867,1
+611,freelancer_611,Bangladesh,"Flask, Data Science",26.29,0.2,94,0.644,4.66,0.9,0.662,0.82,1
+612,freelancer_612,USA,"Pandas, Django, Machine Learning",20.62,0.22,164,0.755,4.86,0.72,0.727,0.884,1
+613,freelancer_613,Pakistan,"Flask, AWS",23.49,3.48,79,0.594,3.82,2.5,0.476,0.678,0
+614,freelancer_614,Pakistan,"Machine Learning, Python, UI/UX, Data Science",5.0,11.69,141,0.93,4.74,1.65,0.935,0.914,1
+615,freelancer_615,USA,"SQL, Flask, iOS",12.6,0.68,107,0.628,3.92,1.66,0.471,0.718,0
+616,freelancer_616,India,"Matplotlib, Graphic Design, UI/UX",25.05,0.67,146,0.542,4.16,0.81,0.418,0.731,0
+617,freelancer_617,Bangladesh,"WordPress, Pandas, Machine Learning",26.42,2.64,119,0.841,4.54,2.03,0.68,0.853,1
+618,freelancer_618,USA,"Django, Python",12.59,1.98,103,0.539,3.97,1.36,0.364,0.698,0
+619,freelancer_619,Pakistan,"Python, Django, iOS",21.81,0.91,191,0.786,4.34,1.62,0.671,0.82,1
+620,freelancer_620,Pakistan,"Data Science, iOS",18.92,1.88,68,0.725,4.64,1.83,0.671,0.827,1
+621,freelancer_621,Bangladesh,"HTML/CSS, Machine Learning, Android",23.52,2.89,50,0.592,4.56,3.0,0.568,0.749,0
+622,freelancer_622,UK,"JavaScript, Seaborn, AWS",17.32,3.78,62,0.752,4.22,0.24,0.682,0.823,1
+623,freelancer_623,USA,"Mobile, React",20.6,0.87,137,0.884,4.0,0.76,0.637,0.834,1
+624,freelancer_624,Philippines,"UI/UX, PHP",22.78,1.02,130,0.524,4.86,0.83,0.46,0.802,0
+625,freelancer_625,Ukraine,"Seaborn, Django",23.57,8.03,183,0.736,4.17,0.63,0.641,0.804,1
+626,freelancer_626,USA,"Django, WordPress",15.05,3.71,144,0.459,4.12,0.75,0.356,0.699,0
+627,freelancer_627,UK,"Mobile, Python, UI/UX",16.88,1.06,198,0.55,4.53,0.55,0.472,0.78,0
+628,freelancer_628,Bangladesh,"iOS, Data Science, Matplotlib",19.52,1.1,94,0.537,3.52,2.56,0.328,0.624,0
+629,freelancer_629,Bangladesh,"AWS, Graphic Design",9.8,3.52,155,0.619,4.3,1.6,0.501,0.758,1
+630,freelancer_630,Pakistan,"iOS, SQL, DevOps, Android",22.49,0.75,45,0.641,4.35,1.2,0.558,0.779,1
+631,freelancer_631,UK,"Pandas, Mobile",30.5,4.92,120,0.72,4.72,2.44,0.652,0.822,1
+632,freelancer_632,Bangladesh,"Flask, Data Science",14.5,0.2,76,0.77,4.76,0.61,0.685,0.881,1
+633,freelancer_633,India,"Machine Learning, PHP, AWS, SQL",15.94,2.34,172,0.679,4.58,1.9,0.572,0.803,0
+634,freelancer_634,USA,"Matplotlib, Azure, PHP, Machine Learning",30.28,0.45,103,0.69,5.0,2.1,0.604,0.849,0
+635,freelancer_635,Pakistan,"Mobile, Machine Learning, Flask",20.11,1.21,150,0.911,4.46,0.86,0.925,0.892,1
+636,freelancer_636,Philippines,"Azure, Data Science, DevOps",5.0,7.12,175,0.694,3.66,2.17,0.452,0.702,0
+637,freelancer_637,UK,"Pandas, Graphic Design",17.93,0.51,61,0.607,4.27,2.03,0.428,0.742,1
+638,freelancer_638,Pakistan,"Android, Data Science",5.0,0.47,35,0.922,4.52,1.67,0.784,0.887,1
+639,freelancer_639,Bangladesh,"HTML/CSS, Android, PHP",15.59,2.07,138,0.495,4.31,0.43,0.37,0.739,1
+640,freelancer_640,Ukraine,"SQL, HTML/CSS",16.97,0.2,92,0.708,3.56,2.15,0.475,0.696,0
+641,freelancer_641,Bangladesh,"Android, HTML/CSS",14.72,9.78,143,0.377,4.44,0.86,0.338,0.703,1
+642,freelancer_642,Philippines,"JavaScript, Matplotlib",29.14,0.34,153,0.57,4.48,1.42,0.566,0.764,0
+643,freelancer_643,Philippines,"Django, JavaScript",34.01,14.73,167,0.708,4.87,0.1,0.7,0.881,1
+644,freelancer_644,Philippines,"Azure, NumPy, Pandas",12.6,3.07,48,0.489,4.24,2.41,0.396,0.689,0
+645,freelancer_645,Philippines,"Graphic Design, Android",33.6,3.76,12,0.602,4.64,0.39,0.555,0.813,0
+646,freelancer_646,Philippines,"iOS, NumPy, Mobile",15.14,1.47,149,0.661,4.08,0.95,0.446,0.761,1
+647,freelancer_647,India,"Mobile, Django",23.63,5.51,37,0.565,4.35,2.74,0.497,0.721,0
+648,freelancer_648,USA,"iOS, Node.js, Azure",22.66,1.05,159,0.499,3.64,0.19,0.384,0.671,0
+649,freelancer_649,UK,"Graphic Design, Python",27.11,2.34,21,0.759,4.63,2.91,0.717,0.817,1
+650,freelancer_650,Pakistan,"Seaborn, UI/UX, Python",21.0,1.45,158,0.597,4.2,0.82,0.47,0.754,1
+651,freelancer_651,Philippines,"Pandas, Django",11.62,3.14,152,0.825,3.69,0.93,0.551,0.776,0
+652,freelancer_652,USA,"SQL, HTML/CSS, PowerBI",26.21,3.99,71,0.758,4.26,0.35,0.543,0.827,1
+653,freelancer_653,Bangladesh,"Mobile, Android, Python",22.13,0.3,102,0.676,3.6,2.17,0.467,0.689,0
+654,freelancer_654,USA,"NumPy, Node.js",10.89,0.37,56,0.617,4.01,1.8,0.533,0.721,0
+655,freelancer_655,Philippines,"JavaScript, Data Science, Python",5.0,0.5,179,0.96,3.68,1.9,0.719,0.803,0
+656,freelancer_656,Ukraine,"Django, Mobile",18.61,3.29,179,0.763,4.16,2.62,0.621,0.772,1
+657,freelancer_657,Pakistan,"React, Python",8.38,1.39,101,0.741,3.98,3.85,0.511,0.72,0
+658,freelancer_658,Philippines,"Flask, Machine Learning, SQL",22.24,1.5,19,0.9,3.91,1.96,0.675,0.806,1
+659,freelancer_659,USA,"UI/UX, HTML/CSS",14.18,2.5,104,0.92,4.01,1.57,0.624,0.832,1
+660,freelancer_660,Bangladesh,"Django, PowerBI, WordPress",15.33,0.2,49,0.725,4.87,0.2,0.588,0.885,0
+661,freelancer_661,USA,"Mobile, SQL, Graphic Design",26.46,0.71,157,0.682,3.73,1.18,0.483,0.725,1
+662,freelancer_662,Philippines,"AWS, Data Science",16.78,0.22,78,0.752,4.61,0.96,0.705,0.851,1
+663,freelancer_663,UK,"React, Android",30.97,0.82,48,0.737,4.73,1.26,0.528,0.853,1
+664,freelancer_664,USA,"Node.js, Machine Learning, WordPress",11.99,4.88,138,0.462,3.81,0.21,0.362,0.677,0
+665,freelancer_665,UK,"Node.js, React, Mobile",13.57,1.06,21,0.736,4.29,0.62,0.629,0.817,0
+666,freelancer_666,Philippines,"NumPy, Node.js, React",17.77,0.3,85,0.484,3.72,1.4,0.366,0.651,0
+667,freelancer_667,USA,"Flask, Data Science, Pandas",14.43,2.13,95,0.776,5.0,0.8,0.855,0.905,1
+668,freelancer_668,Bangladesh,"Matplotlib, DevOps, HTML/CSS",55.83,3.07,105,0.87,3.51,0.53,0.641,0.78,1
+669,freelancer_669,India,"WordPress, PowerBI, HTML/CSS, NumPy",18.26,2.98,139,0.944,5.0,2.11,0.848,0.938,1
+670,freelancer_670,India,"Pandas, React, Python",21.36,0.65,76,0.905,4.43,1.92,0.93,0.866,1
+671,freelancer_671,UK,"React, Django, NumPy",25.03,8.97,145,0.922,4.2,0.9,0.752,0.867,1
+672,freelancer_672,Philippines,"PowerBI, Azure",28.37,2.31,135,0.488,5.0,1.29,0.471,0.795,1
+673,freelancer_673,UK,"UI/UX, Machine Learning",7.41,4.13,34,0.736,4.05,2.54,0.573,0.752,0
+674,freelancer_674,Philippines,"Pandas, Django, JavaScript",12.77,1.02,11,0.592,4.09,0.26,0.505,0.752,0
+675,freelancer_675,Philippines,"SQL, PowerBI",26.62,3.59,99,0.753,4.31,3.54,0.611,0.767,1
+676,freelancer_676,India,"DevOps, Matplotlib, NumPy, SQL",15.98,8.73,134,0.878,4.57,1.26,0.749,0.885,1
+677,freelancer_677,Bangladesh,"Mobile, Machine Learning",17.18,2.8,70,0.782,4.08,1.44,0.563,0.794,1
+678,freelancer_678,Bangladesh,"Python, WordPress, SQL",12.26,4.56,8,0.842,4.57,0.99,0.676,0.877,1
+679,freelancer_679,USA,"Flask, Node.js, Android",18.59,1.58,86,0.748,4.86,4.15,0.737,0.814,1
+680,freelancer_680,UK,"AWS, iOS, UI/UX",26.85,0.2,18,0.648,5.0,2.45,0.546,0.828,1
+681,freelancer_681,Bangladesh,"Mobile, JavaScript",17.18,2.31,160,0.409,4.9,1.87,0.378,0.745,0
+682,freelancer_682,Ukraine,"Data Science, iOS, Pandas",20.82,0.4,189,0.698,4.39,2.43,0.616,0.779,1
+683,freelancer_683,Pakistan,"Pandas, Machine Learning, Node.js",13.04,0.4,55,0.912,3.87,0.62,0.75,0.832,1
+684,freelancer_684,USA,"Seaborn, DevOps, NumPy, Django",29.14,1.92,122,0.826,3.73,1.25,0.606,0.774,0
+685,freelancer_685,USA,"Flask, Mobile, Django",19.61,1.6,10,0.867,4.76,0.95,0.809,0.908,1
+686,freelancer_686,India,"WordPress, Pandas",16.75,0.2,81,0.843,4.38,1.65,0.832,0.844,1
+687,freelancer_687,UK,"iOS, Pandas, Azure",8.71,0.7,200,0.858,3.78,1.35,0.585,0.789,1
+688,freelancer_688,Ukraine,"Azure, Python, Matplotlib",22.69,9.96,157,0.768,4.36,1.41,0.577,0.82,1
+689,freelancer_689,Bangladesh,"SQL, DevOps",33.59,0.2,33,0.681,4.3,1.19,0.533,0.788,0
+690,freelancer_690,Bangladesh,"Pandas, iOS",33.08,1.12,35,0.951,4.71,2.46,0.837,0.902,1
+691,freelancer_691,Philippines,"Data Science, JavaScript, PowerBI",11.79,2.31,59,0.598,4.32,2.64,0.482,0.732,1
+692,freelancer_692,USA,"Flask, PowerBI",26.23,0.31,192,0.733,4.72,0.63,0.631,0.863,1
+693,freelancer_693,UK,"Machine Learning, HTML/CSS",25.79,6.58,51,0.366,4.39,1.08,0.269,0.689,0
+694,freelancer_694,UK,"Azure, Machine Learning, Node.js",21.81,1.28,177,0.613,3.89,2.81,0.447,0.686,0
+695,freelancer_695,UK,"WordPress, iOS, Pandas, Azure",33.73,0.63,49,0.791,2.76,1.65,0.405,0.647,0
+696,freelancer_696,Philippines,"Machine Learning, DevOps, WordPress",23.47,12.71,181,0.767,4.34,2.76,0.768,0.791,1
+697,freelancer_697,India,"Pandas, JavaScript, Seaborn",18.06,3.21,46,0.863,4.58,0.12,0.748,0.904,1
+698,freelancer_698,Bangladesh,"NumPy, Graphic Design",15.61,5.8,91,0.673,3.51,2.2,0.471,0.678,0
+699,freelancer_699,UK,"PowerBI, React, SQL",8.91,0.57,173,0.427,4.08,1.24,0.372,0.674,0
+700,freelancer_700,Ukraine,"AWS, Flask, PowerBI",5.76,1.19,193,0.808,4.58,2.08,0.689,0.845,1
+701,freelancer_701,Ukraine,"iOS, Seaborn",21.01,2.17,110,0.657,4.19,0.48,0.581,0.781,0
+702,freelancer_702,Philippines,"Node.js, HTML/CSS",7.79,0.48,64,0.808,4.62,0.5,0.668,0.881,0
+703,freelancer_703,India,"JavaScript, Django, Machine Learning",25.65,1.91,172,0.915,4.55,0.12,0.779,0.918,1
+704,freelancer_704,Philippines,"Android, Matplotlib, Django",11.89,0.44,6,0.822,3.94,0.95,0.558,0.802,1
+705,freelancer_705,Pakistan,"Seaborn, Django, NumPy",29.75,0.29,127,0.788,4.06,1.63,0.719,0.79,0
+706,freelancer_706,USA,"WordPress, UI/UX",16.67,3.89,6,0.546,3.88,1.01,0.389,0.698,0
+707,freelancer_707,Bangladesh,"Django, Android",14.79,5.92,63,0.517,4.53,1.17,0.37,0.756,1
+708,freelancer_708,Philippines,"AWS, Matplotlib",19.21,4.02,151,0.3,3.54,1.22,0.203,0.57,0
+709,freelancer_709,Philippines,"Pandas, Seaborn",26.64,0.65,33,0.773,5.0,1.0,0.664,0.901,1
+710,freelancer_710,Bangladesh,"Flask, DevOps, Azure, SQL",22.59,0.98,165,0.909,4.94,0.38,1.02,0.954,1
+711,freelancer_711,USA,"SQL, NumPy",20.86,3.4,135,0.3,4.39,0.3,0.259,0.682,0
+712,freelancer_712,Pakistan,"Node.js, Python, Machine Learning",31.55,0.56,113,0.565,4.67,2.1,0.511,0.77,1
+713,freelancer_713,Ukraine,"HTML/CSS, React, NumPy",27.57,5.31,69,0.501,4.39,0.88,0.404,0.741,1
+714,freelancer_714,Ukraine,"Seaborn, Matplotlib",5.0,0.74,144,0.686,4.1,1.29,0.538,0.765,0
+715,freelancer_715,India,"Matplotlib, Android, Mobile",26.85,0.3,34,0.777,4.74,1.7,0.71,0.859,1
+716,freelancer_716,Philippines,"Flask, iOS, Graphic Design",5.0,2.43,192,0.574,3.58,1.69,0.48,0.661,0
+717,freelancer_717,USA,"Matplotlib, Pandas",12.03,7.31,118,0.799,3.34,0.49,0.471,0.737,0
+718,freelancer_718,India,"Seaborn, Graphic Design, Python",13.49,5.64,165,0.81,4.84,1.73,0.759,0.881,1
+719,freelancer_719,Ukraine,"HTML/CSS, WordPress",17.19,0.25,157,0.502,4.33,1.18,0.372,0.729,0
+720,freelancer_720,India,"Mobile, Matplotlib, Graphic Design",21.78,2.78,60,0.772,4.34,0.78,0.643,0.832,1
+721,freelancer_721,India,"Pandas, WordPress, NumPy",32.18,0.2,192,0.713,5.0,0.9,0.666,0.881,1
+722,freelancer_722,Pakistan,"DevOps, SQL",17.05,1.28,29,0.692,4.66,2.92,0.612,0.796,1
+723,freelancer_723,Pakistan,"Pandas, PowerBI, UI/UX",27.21,4.86,154,0.922,4.57,2.82,0.792,0.869,1
+724,freelancer_724,India,"AWS, SQL, Android",24.91,9.97,189,0.769,4.35,0.23,0.734,0.843,1
+725,freelancer_725,UK,"UI/UX, Django",34.25,0.74,154,0.834,4.21,1.13,0.739,0.833,1
+726,freelancer_726,Bangladesh,"Mobile, NumPy",22.42,3.46,134,0.713,4.29,3.3,0.607,0.756,1
+727,freelancer_727,Ukraine,"Azure, Mobile",18.15,2.56,113,0.815,3.82,1.17,0.633,0.782,1
+728,freelancer_728,Ukraine,"Django, PowerBI, Seaborn",22.88,1.43,21,0.897,4.94,0.2,0.972,0.953,1
+729,freelancer_729,Pakistan,"Matplotlib, Graphic Design, Data Science, Django",15.62,3.29,188,0.588,3.74,2.53,0.481,0.667,0
+730,freelancer_730,UK,"WordPress, AWS, Flask",25.17,1.07,9,0.804,4.68,1.75,0.733,0.861,1
+731,freelancer_731,UK,"Django, SQL, React, AWS",11.17,2.34,70,0.573,4.89,0.97,0.567,0.819,0
+732,freelancer_732,Philippines,"Machine Learning, Pandas, Matplotlib, Python",5.0,1.52,152,0.847,3.4,0.11,0.59,0.768,0
+733,freelancer_733,Bangladesh,"PHP, iOS, PowerBI",9.71,4.57,139,0.964,4.51,0.59,0.786,0.922,1
+734,freelancer_734,India,"PowerBI, Matplotlib, PHP",12.69,6.33,72,0.924,4.27,0.52,0.823,0.883,1
+735,freelancer_735,Philippines,"WordPress, UI/UX, SQL, Flask",19.23,6.36,109,0.792,3.84,0.26,0.518,0.795,1
+736,freelancer_736,Philippines,"Azure, AWS, Pandas",25.28,8.21,110,0.811,5.0,0.9,0.684,0.916,1
+737,freelancer_737,UK,"NumPy, Android, Machine Learning",9.44,2.3,70,0.925,4.53,1.28,0.732,0.896,1
+738,freelancer_738,UK,"Django, iOS",19.72,1.66,25,0.823,4.27,3.09,0.685,0.796,1
+739,freelancer_739,UK,"Flask, Mobile, PowerBI",5.0,0.37,192,0.668,4.04,0.44,0.504,0.769,0
+740,freelancer_740,India,"Machine Learning, React, WordPress",25.57,0.22,5,0.831,4.05,2.15,0.698,0.793,1
+741,freelancer_741,India,"Flask, Seaborn, Mobile",14.8,0.73,56,0.781,3.67,1.82,0.592,0.741,0
+742,freelancer_742,Philippines,"Matplotlib, Pandas",31.68,3.29,71,0.525,4.89,1.14,0.531,0.799,1
+743,freelancer_743,Philippines,"React, Android, WordPress",5.91,1.24,138,0.784,4.16,0.61,0.62,0.82,1
+744,freelancer_744,Pakistan,"Azure, Graphic Design",18.69,6.66,150,0.873,3.42,0.76,0.568,0.767,0
+745,freelancer_745,Ukraine,"NumPy, WordPress, Azure",26.91,6.19,90,0.738,4.88,1.17,0.651,0.872,1
+746,freelancer_746,Ukraine,"AWS, SQL",23.64,1.62,89,0.78,4.56,1.36,0.715,0.848,1
+747,freelancer_747,Ukraine,"DevOps, iOS, SQL",21.44,8.81,62,0.507,3.37,2.62,0.339,0.596,0
+748,freelancer_748,Pakistan,"Seaborn, Pandas, iOS",30.67,7.07,33,0.381,4.94,2.39,0.397,0.729,0
+749,freelancer_749,Ukraine,"iOS, Machine Learning",9.08,3.54,13,0.928,3.97,0.61,0.643,0.849,1
+750,freelancer_750,UK,"Graphic Design, Data Science",14.61,1.24,148,0.914,3.77,3.19,0.652,0.771,1
+751,freelancer_751,India,"Data Science, React, Node.js",21.51,0.67,192,0.824,4.76,2.68,0.777,0.859,1
+752,freelancer_752,India,"PowerBI, Pandas",20.24,5.2,81,0.511,4.06,0.39,0.356,0.718,0
+753,freelancer_753,Ukraine,"Data Science, WordPress, Django, Flask",21.68,10.16,98,0.984,3.75,1.37,0.85,0.829,1
+754,freelancer_754,Philippines,"PHP, Mobile, UI/UX, React",10.49,3.77,171,0.3,4.75,2.14,0.252,0.685,0
+755,freelancer_755,Bangladesh,"Seaborn, Data Science",10.62,0.71,101,0.871,4.79,2.54,0.759,0.881,1
+756,freelancer_756,UK,"Data Science, JavaScript, PowerBI",25.47,0.23,38,0.672,4.82,2.08,0.622,0.824,1
+757,freelancer_757,Pakistan,"Python, WordPress, Flask",33.37,2.87,9,0.767,5.0,1.56,0.684,0.887,1
+758,freelancer_758,Bangladesh,"SQL, Matplotlib",23.24,0.69,20,0.905,3.63,1.96,0.633,0.777,1
+759,freelancer_759,India,"UI/UX, Machine Learning",26.58,3.45,175,0.777,4.1,1.22,0.69,0.798,0
+760,freelancer_760,Ukraine,"UI/UX, iOS",23.79,0.2,142,0.846,4.28,2.94,0.709,0.808,1
+761,freelancer_761,Pakistan,"React, UI/UX, Azure",25.62,0.31,48,0.641,4.09,1.18,0.527,0.751,0
+762,freelancer_762,UK,"Azure, Python",24.89,1.07,184,0.911,3.46,1.99,0.612,0.76,0
+763,freelancer_763,India,"DevOps, React",17.17,2.51,14,0.96,4.41,2.16,0.724,0.878,1
+764,freelancer_764,Ukraine,"iOS, UI/UX, Machine Learning",11.83,3.6,153,0.644,4.9,2.16,0.606,0.821,1
+765,freelancer_765,UK,"iOS, Pandas, Machine Learning",17.76,6.53,186,0.517,4.37,0.61,0.409,0.749,1
+766,freelancer_766,Philippines,"NumPy, PowerBI, React",18.35,3.87,147,0.81,4.22,1.32,0.644,0.821,1
+767,freelancer_767,Bangladesh,"Mobile, Seaborn",14.34,5.32,194,0.882,5.0,1.39,0.843,0.931,1
+768,freelancer_768,Bangladesh,"Mobile, UI/UX, Android",13.06,0.25,44,0.618,4.15,0.46,0.6,0.764,0
+769,freelancer_769,Bangladesh,"Machine Learning, Graphic Design, JavaScript",13.84,0.2,124,0.711,3.81,1.28,0.456,0.743,1
+770,freelancer_770,USA,"React, HTML/CSS, Python",19.79,1.25,132,0.794,3.07,1.88,0.449,0.678,1
+771,freelancer_771,Ukraine,"Flask, Matplotlib",33.44,0.43,16,0.678,3.72,0.5,0.467,0.737,0
+772,freelancer_772,UK,"DevOps, React, Android, Seaborn",14.87,0.36,193,0.608,4.22,1.96,0.469,0.738,0
+773,freelancer_773,Bangladesh,"Graphic Design, Android, Azure, Flask",5.0,5.38,103,0.882,3.38,0.75,0.567,0.765,0
+774,freelancer_774,Ukraine,"Mobile, DevOps",10.54,8.45,128,0.874,4.49,0.41,0.686,0.892,1
+775,freelancer_775,Philippines,"Mobile, iOS, Matplotlib",12.52,3.36,7,0.944,4.19,2.25,0.794,0.846,0
+776,freelancer_776,Bangladesh,"WordPress, Mobile, Graphic Design",17.31,1.96,166,0.491,3.59,2.43,0.292,0.618,0
+777,freelancer_777,UK,"DevOps, React",19.54,4.25,23,0.93,3.89,0.86,0.673,0.836,0
+778,freelancer_778,Ukraine,"WordPress, Machine Learning, PHP",36.32,9.01,108,0.409,3.43,2.62,0.254,0.568,0
+779,freelancer_779,Bangladesh,"Android, WordPress",30.71,3.35,172,0.553,4.21,1.1,0.491,0.735,0
+780,freelancer_780,UK,"Data Science, Pandas, PHP",15.28,0.2,162,0.866,4.02,1.95,0.629,0.806,1
+781,freelancer_781,India,"NumPy, JavaScript, PHP",33.27,0.21,32,0.743,4.49,0.76,0.593,0.839,1
+782,freelancer_782,Philippines,"NumPy, Android, Flask",23.95,5.76,6,0.42,4.29,0.1,0.3,0.717,1
+783,freelancer_783,Ukraine,"NumPy, DevOps, Machine Learning, JavaScript",6.36,8.57,67,0.763,5.0,3.09,0.773,0.855,0
+784,freelancer_784,UK,"SQL, Azure, DevOps",12.64,12.67,100,0.825,4.47,0.28,0.703,0.875,1
+785,freelancer_785,UK,"SQL, NumPy, HTML/CSS",10.64,7.63,40,0.442,4.27,1.19,0.423,0.701,0
+786,freelancer_786,USA,"Android, Pandas, PHP",22.83,7.3,193,0.792,4.61,1.26,0.715,0.859,1
+787,freelancer_787,Ukraine,"Graphic Design, Mobile, HTML/CSS",22.49,4.85,29,0.3,4.97,1.28,0.297,0.726,0
+788,freelancer_788,India,"Machine Learning, PowerBI, SQL, React",32.29,3.34,55,0.893,3.95,0.69,0.668,0.833,1
+789,freelancer_789,Ukraine,"NumPy, Azure",17.48,1.4,98,0.963,4.18,0.37,0.732,0.89,1
+790,freelancer_790,Philippines,"Mobile, React, Data Science",21.81,1.75,103,0.905,4.18,2.39,0.692,0.829,1
+791,freelancer_791,USA,"Matplotlib, Python, Django",26.19,4.52,90,0.413,5.0,0.12,0.388,0.792,0
+792,freelancer_792,Ukraine,"PowerBI, Python, Android",22.83,1.77,72,0.719,4.91,0.38,0.534,0.884,1
+793,freelancer_793,Ukraine,"React, NumPy, AWS",10.89,4.31,67,0.684,3.8,2.31,0.53,0.711,1
+794,freelancer_794,Bangladesh,"WordPress, Android",34.8,0.2,79,0.6,4.99,1.55,0.549,0.828,1
+795,freelancer_795,UK,"WordPress, SQL, React",16.7,1.87,100,0.75,4.14,0.41,0.593,0.81,1
+796,freelancer_796,Philippines,"SQL, AWS, UI/UX",28.14,0.2,185,0.867,4.84,1.82,0.775,0.9,1
+797,freelancer_797,India,"Node.js, Matplotlib, PowerBI",13.65,0.68,58,0.876,3.8,3.4,0.628,0.757,1
+798,freelancer_798,USA,"Seaborn, NumPy",11.98,1.31,114,0.686,3.75,0.25,0.462,0.748,1
+799,freelancer_799,UK,"Matplotlib, Graphic Design",14.95,1.36,136,0.748,4.21,0.51,0.562,0.815,1
+800,freelancer_800,Pakistan,"PowerBI, Seaborn, Azure",14.08,0.93,198,0.776,3.17,0.2,0.448,0.716,0
+801,freelancer_801,Philippines,"SQL, AWS",21.42,0.2,46,0.42,4.65,2.08,0.394,0.717,0
+802,freelancer_802,USA,"Python, Azure, SQL",31.73,0.97,29,0.602,5.0,2.47,0.523,0.811,1
+803,freelancer_803,India,"Android, iOS, Machine Learning",22.67,0.8,76,0.333,5.0,0.65,0.355,0.754,1
+804,freelancer_804,USA,"Node.js, SQL, Mobile",21.0,0.52,159,0.53,5.0,1.49,0.496,0.806,1
+805,freelancer_805,USA,"Data Science, Mobile, PowerBI",16.54,2.61,53,0.801,4.8,0.19,0.705,0.904,1
+806,freelancer_806,USA,"Python, PowerBI",23.83,2.88,46,0.594,4.42,0.78,0.459,0.779,1
+807,freelancer_807,Bangladesh,"AWS, UI/UX, Data Science",22.38,2.64,188,0.68,3.86,1.9,0.468,0.724,0
+808,freelancer_808,Pakistan,"JavaScript, Flask, Data Science, HTML/CSS",5.0,3.73,29,0.753,4.22,2.23,0.655,0.783,1
+809,freelancer_809,India,"Flask, Mobile, DevOps",14.57,1.98,60,0.792,4.44,1.47,0.747,0.836,1
+810,freelancer_810,India,"Mobile, Machine Learning, SQL",21.76,5.07,170,0.956,4.6,0.79,0.731,0.925,1
+811,freelancer_811,India,"Node.js, iOS, PHP",12.6,3.85,92,0.671,4.39,1.04,0.511,0.797,0
+812,freelancer_812,UK,"Azure, Node.js, Django",31.51,0.81,109,0.868,4.27,2.23,0.714,0.829,1
+813,freelancer_813,Philippines,"HTML/CSS, AWS",15.17,0.2,183,0.858,4.21,0.29,0.707,0.858,1
+814,freelancer_814,India,"Flask, Node.js",27.25,4.63,78,0.606,5.0,0.54,0.56,0.851,1
+815,freelancer_815,Philippines,"PowerBI, iOS, NumPy, Node.js",13.79,2.92,53,0.504,3.96,0.01,0.384,0.712,0
+816,freelancer_816,India,"HTML/CSS, PHP",16.79,2.49,63,0.495,4.28,0.75,0.349,0.729,0
+817,freelancer_817,Pakistan,"DevOps, Seaborn, Data Science",21.85,0.92,149,0.893,4.17,2.2,0.698,0.827,1
+818,freelancer_818,UK,"React, Matplotlib, HTML/CSS",33.97,5.76,173,0.615,4.7,0.62,0.487,0.82,1
+819,freelancer_819,UK,"Android, React",22.61,0.2,200,0.952,3.81,0.03,0.574,0.852,1
+820,freelancer_820,USA,"Python, JavaScript",22.01,0.3,21,0.49,4.05,0.79,0.351,0.701,0
+821,freelancer_821,Bangladesh,"React, Mobile, Pandas",22.88,0.56,28,0.54,4.13,1.22,0.422,0.719,0
+822,freelancer_822,UK,"Android, Seaborn",29.63,1.49,178,0.565,4.52,0.65,0.507,0.782,1
+823,freelancer_823,UK,"PHP, Data Science, PowerBI",34.77,8.91,144,0.619,3.64,4.13,0.441,0.635,0
+824,freelancer_824,Pakistan,"Flask, Machine Learning, Graphic Design",26.66,3.69,7,0.577,4.52,2.47,0.454,0.75,0
+825,freelancer_825,India,"SQL, Matplotlib, WordPress",26.98,2.18,113,0.888,3.15,2.11,0.578,0.715,0
+826,freelancer_826,Ukraine,"PowerBI, JavaScript, Mobile",9.81,0.63,125,0.845,4.27,2.55,0.612,0.814,1
+827,freelancer_827,UK,"React, PHP, HTML/CSS",26.21,0.87,87,0.606,3.99,0.35,0.483,0.744,0
+828,freelancer_828,UK,"iOS, NumPy, React",17.85,2.1,48,0.886,4.34,1.6,0.668,0.855,1
+829,freelancer_829,Ukraine,"HTML/CSS, JavaScript, Mobile, Python",12.21,5.17,30,0.921,5.0,0.11,0.91,0.97,1
+830,freelancer_830,Bangladesh,"HTML/CSS, iOS, PowerBI",17.72,3.45,176,0.652,3.82,2.91,0.529,0.69,0
+831,freelancer_831,Philippines,"Flask, Django, UI/UX",26.27,1.25,121,0.932,4.62,1.75,0.766,0.899,1
+832,freelancer_832,Pakistan,"WordPress, PHP, Data Science, Django",21.5,1.53,102,0.581,4.19,3.12,0.494,0.702,1
+833,freelancer_833,Ukraine,"Azure, iOS, Node.js",26.82,0.3,130,0.943,4.06,0.26,0.681,0.872,1
+834,freelancer_834,Ukraine,"WordPress, Matplotlib",20.15,0.63,183,0.58,3.95,0.79,0.425,0.722,0
+835,freelancer_835,Bangladesh,"Machine Learning, Mobile, WordPress",26.75,0.2,28,0.639,5.0,1.41,0.652,0.846,1
+836,freelancer_836,UK,"Matplotlib, PowerBI, UI/UX",19.61,7.31,41,0.835,4.33,1.96,0.633,0.829,1
+837,freelancer_837,UK,"Azure, Mobile",13.44,2.82,91,0.917,4.35,1.1,0.747,0.877,1
+838,freelancer_838,Pakistan,"Machine Learning, PowerBI, AWS",5.0,1.87,76,0.846,4.23,2.41,0.659,0.813,1
+839,freelancer_839,USA,"AWS, NumPy",9.32,0.2,8,0.64,4.27,1.92,0.519,0.755,1
+840,freelancer_840,USA,"UI/UX, NumPy",14.83,1.94,91,0.807,3.82,0.02,0.519,0.802,0
+841,freelancer_841,Ukraine,"UI/UX, PowerBI, PHP, WordPress",28.41,0.63,37,0.819,4.43,0.19,0.651,0.87,1
+842,freelancer_842,UK,"Node.js, PowerBI, Matplotlib",19.02,3.22,179,0.829,4.77,1.69,0.819,0.881,1
+843,freelancer_843,Ukraine,"iOS, Pandas, SQL",19.28,1.42,49,0.814,4.33,1.87,0.658,0.824,1
+844,freelancer_844,Ukraine,"Matplotlib, Pandas, PHP",29.86,3.35,81,0.671,4.36,0.31,0.534,0.808,0
+845,freelancer_845,UK,"Node.js, React",19.43,1.14,167,0.741,3.73,1.72,0.467,0.735,0
+846,freelancer_846,Bangladesh,"PHP, SQL, Data Science",19.82,1.46,120,0.632,4.36,0.32,0.503,0.794,1
+847,freelancer_847,Philippines,"Azure, Machine Learning, Django",27.14,1.67,138,0.783,3.24,1.18,0.441,0.707,0
+848,freelancer_848,Philippines,"iOS, SQL",8.43,1.36,159,0.65,4.65,0.18,0.63,0.835,1
+849,freelancer_849,Bangladesh,"PowerBI, AWS, iOS",31.35,4.04,150,0.524,4.35,0.54,0.384,0.751,0
+850,freelancer_850,Ukraine,"Seaborn, Machine Learning",11.5,1.77,156,0.631,4.25,2.18,0.457,0.745,0
+851,freelancer_851,Bangladesh,"Node.js, Flask, Azure, Pandas",17.84,1.31,107,0.718,5.0,0.6,0.66,0.889,1
+852,freelancer_852,India,"Seaborn, SQL, AWS",17.6,1.63,196,0.712,5.0,1.82,0.665,0.863,1
+853,freelancer_853,UK,"Data Science, NumPy, UI/UX",29.41,1.51,192,0.928,4.14,1.14,0.686,0.857,0
+854,freelancer_854,India,"React, SQL, Node.js, Python",26.32,1.36,120,0.728,4.04,0.53,0.537,0.788,0
+855,freelancer_855,USA,"Django, AWS, HTML/CSS",19.05,5.07,156,0.39,4.65,0.48,0.338,0.738,1
+856,freelancer_856,UK,"Azure, DevOps",22.48,0.72,36,0.377,4.74,2.17,0.326,0.71,0
+857,freelancer_857,UK,"React, HTML/CSS",36.59,2.13,149,0.971,3.71,1.17,0.756,0.825,0
+858,freelancer_858,Pakistan,"Seaborn, Node.js, Azure",25.65,1.25,108,0.491,4.44,1.56,0.398,0.729,0
+859,freelancer_859,UK,"Azure, JavaScript, UI/UX",29.35,8.62,170,0.706,4.22,1.31,0.578,0.785,1
+860,freelancer_860,USA,"Flask, Data Science, PHP",19.33,9.48,57,0.635,3.99,2.52,0.418,0.711,1
+861,freelancer_861,Philippines,"Pandas, SQL",17.61,0.2,184,0.826,4.02,2.17,0.542,0.788,1
+862,freelancer_862,Philippines,"Node.js, UI/UX, HTML/CSS, Machine Learning",10.89,1.98,26,0.682,4.72,0.43,0.514,0.849,1
+863,freelancer_863,Ukraine,"Data Science, iOS",11.03,0.76,51,0.874,4.68,0.08,0.812,0.919,1
+864,freelancer_864,UK,"PowerBI, Matplotlib",11.77,4.46,159,0.926,4.15,0.38,0.618,0.873,1
+865,freelancer_865,Philippines,"Matplotlib, PHP",20.65,2.41,188,0.716,3.73,3.21,0.445,0.697,0
+866,freelancer_866,India,"PHP, Matplotlib",15.42,0.62,32,0.771,3.5,0.81,0.48,0.739,0
+867,freelancer_867,Ukraine,"WordPress, UI/UX",24.48,0.28,37,0.623,4.65,1.52,0.5,0.799,1
+868,freelancer_868,UK,"SQL, Flask",28.86,5.89,42,0.671,4.84,1.35,0.644,0.84,1
+869,freelancer_869,India,"iOS, Python",27.52,6.88,97,0.891,5.0,2.12,0.942,0.919,1
+870,freelancer_870,Bangladesh,"Django, JavaScript, Python",22.18,3.4,136,0.47,4.05,0.75,0.321,0.695,0
+871,freelancer_871,Bangladesh,"UI/UX, React, Azure",36.92,2.36,10,0.936,4.67,0.45,0.739,0.932,1
+872,freelancer_872,Pakistan,"Django, Python, Data Science",16.95,1.32,30,0.645,4.88,0.31,0.611,0.856,1
+873,freelancer_873,UK,"Seaborn, JavaScript, AWS",14.73,2.74,74,0.661,5.0,1.64,0.682,0.848,1
+874,freelancer_874,Bangladesh,"DevOps, Seaborn, Azure",16.83,0.64,76,0.912,3.56,0.3,0.617,0.805,1
+875,freelancer_875,Bangladesh,"Android, Flask, Azure",24.06,0.61,11,0.918,4.53,1.66,0.876,0.887,1
+876,freelancer_876,Philippines,"Android, HTML/CSS",27.86,4.74,64,0.347,3.59,1.22,0.227,0.592,0
+877,freelancer_877,Pakistan,"iOS, Android, Django",20.56,0.2,121,0.544,3.99,0.84,0.4,0.713,1
+878,freelancer_878,Pakistan,"Django, Pandas, SQL",17.59,3.93,62,0.696,3.92,0.94,0.451,0.756,0
+879,freelancer_879,Philippines,"Python, NumPy, Flask, Seaborn",26.3,0.2,186,0.94,4.56,0.0,0.869,0.931,1
+880,freelancer_880,UK,"React, Azure",16.8,2.26,6,0.603,4.63,0.94,0.503,0.802,1
+881,freelancer_881,India,"Node.js, Mobile, Pandas",27.62,0.38,172,0.78,3.56,1.26,0.473,0.739,0
+882,freelancer_882,Ukraine,"iOS, Matplotlib",18.6,0.65,14,0.708,3.79,1.84,0.55,0.728,0
+883,freelancer_883,UK,"Python, PHP, iOS",16.65,1.74,123,0.611,4.14,2.26,0.537,0.724,1
+884,freelancer_884,India,"Flask, DevOps",17.82,6.27,160,0.705,4.85,1.49,0.671,0.851,1
+885,freelancer_885,Pakistan,"Node.js, React, iOS",21.67,1.73,136,0.638,3.65,0.21,0.359,0.72,0
+886,freelancer_886,USA,"Node.js, PHP, Machine Learning, Graphic Design",13.27,1.22,43,0.76,4.48,3.07,0.547,0.797,0
+887,freelancer_887,UK,"PowerBI, React",19.58,0.93,117,0.61,4.26,0.36,0.481,0.775,1
+888,freelancer_888,USA,"React, PHP",19.26,0.54,138,0.905,4.0,1.01,0.567,0.836,1
+889,freelancer_889,India,"SQL, PHP",22.73,2.42,72,0.614,4.5,1.24,0.452,0.785,0
+890,freelancer_890,UK,"JavaScript, NumPy, Seaborn",13.12,3.04,59,0.596,4.66,0.72,0.467,0.807,1
+891,freelancer_891,USA,"Node.js, Matplotlib",32.26,3.78,75,0.88,3.99,2.18,0.591,0.803,1
+892,freelancer_892,USA,"WordPress, Machine Learning",31.47,0.68,158,0.62,4.58,1.7,0.5,0.787,0
+893,freelancer_893,Ukraine,"Machine Learning, Mobile, JavaScript, Node.js",6.5,1.55,93,0.894,4.22,1.94,0.731,0.838,1
+894,freelancer_894,UK,"Django, Machine Learning",29.84,2.05,41,0.558,4.84,0.82,0.508,0.811,1
+895,freelancer_895,USA,"AWS, Flask, WordPress, PHP",15.29,5.79,33,0.509,5.0,1.89,0.442,0.79,1
+896,freelancer_896,Ukraine,"DevOps, Python, Azure, NumPy",27.79,3.07,53,0.549,3.24,2.51,0.376,0.598,0
+897,freelancer_897,Ukraine,"Matplotlib, HTML/CSS, DevOps",21.97,6.45,68,0.699,4.09,0.74,0.561,0.78,1
+898,freelancer_898,UK,"SQL, WordPress",21.27,2.04,200,0.754,4.56,1.09,0.594,0.844,0
+899,freelancer_899,USA,"Mobile, PowerBI",26.97,3.41,69,0.874,4.11,1.01,0.729,0.838,1
+900,freelancer_900,Ukraine,"SQL, iOS",21.33,0.66,162,0.755,4.47,2.16,0.601,0.813,1
+901,freelancer_901,Pakistan,"AWS, HTML/CSS",20.1,0.27,170,0.831,4.43,0.49,0.776,0.868,0
+902,freelancer_902,UK,"WordPress, HTML/CSS, JavaScript",16.86,1.16,189,0.771,5.0,1.49,0.865,0.89,1
+903,freelancer_903,Pakistan,"PHP, React, PowerBI",24.42,0.56,180,0.629,3.42,1.09,0.404,0.674,0
+904,freelancer_904,Philippines,"Node.js, DevOps",5.0,8.42,170,0.614,3.63,1.4,0.365,0.686,0
+905,freelancer_905,Bangladesh,"PowerBI, Node.js, Graphic Design",17.2,2.71,121,0.928,4.29,2.69,0.572,0.843,1
+906,freelancer_906,Pakistan,"React, PHP, SQL",22.34,3.81,145,0.3,3.77,1.94,0.185,0.581,0
+907,freelancer_907,USA,"Matplotlib, AWS, PowerBI",21.88,0.94,137,0.556,4.44,1.16,0.493,0.76,0
+908,freelancer_908,India,"iOS, WordPress",13.92,1.9,89,0.65,3.67,0.6,0.461,0.719,1
+909,freelancer_909,Philippines,"Django, Graphic Design, PowerBI",13.28,0.32,95,0.722,3.87,1.98,0.586,0.739,0
+910,freelancer_910,Pakistan,"Flask, Graphic Design",27.28,0.36,177,0.704,4.72,1.56,0.613,0.834,1
+911,freelancer_911,Ukraine,"JavaScript, iOS",12.75,2.83,21,0.71,4.43,1.36,0.617,0.809,1
+912,freelancer_912,Philippines,"Graphic Design, Django, Python",13.43,3.92,73,0.797,4.04,1.17,0.65,0.8,1
+913,freelancer_913,Pakistan,"Machine Learning, PHP",35.87,1.51,105,0.906,3.96,2.15,0.698,0.81,1
+914,freelancer_914,Ukraine,"WordPress, Matplotlib",7.15,5.48,63,0.612,4.64,0.49,0.516,0.815,1
+915,freelancer_915,Pakistan,"Android, HTML/CSS, JavaScript",15.58,3.27,91,0.319,4.68,2.19,0.291,0.683,0
+916,freelancer_916,India,"PHP, Seaborn, DevOps",11.21,4.27,183,0.696,4.81,2.35,0.603,0.826,1
+917,freelancer_917,India,"PowerBI, PHP",12.1,0.52,35,0.569,4.56,2.43,0.465,0.752,1
+918,freelancer_918,Ukraine,"Django, iOS, Pandas",5.0,0.2,183,0.489,4.05,2.45,0.398,0.668,0
+919,freelancer_919,Pakistan,"iOS, PowerBI, NumPy",11.22,2.52,169,0.387,4.21,1.86,0.343,0.661,0
+920,freelancer_920,Bangladesh,"Python, Mobile, Matplotlib",34.44,0.52,45,0.78,3.91,1.08,0.651,0.782,0
+921,freelancer_921,India,"iOS, HTML/CSS",23.71,2.81,62,0.803,4.22,0.38,0.614,0.838,1
+922,freelancer_922,India,"WordPress, AWS, Mobile",23.29,4.2,34,0.842,4.28,1.29,0.609,0.84,1
+923,freelancer_923,India,"React, Flask, Seaborn, Android",15.05,4.33,135,0.685,4.34,1.49,0.576,0.787,1
+924,freelancer_924,UK,"Mobile, NumPy, Matplotlib, SQL",16.1,1.48,17,0.836,4.51,2.1,0.672,0.847,0
+925,freelancer_925,Philippines,"Azure, Pandas, JavaScript",13.8,3.11,65,0.607,4.37,1.67,0.488,0.76,0
+926,freelancer_926,Pakistan,"Azure, Mobile, JavaScript, Android",13.66,3.36,122,0.732,4.41,0.24,0.7,0.837,1
+927,freelancer_927,Bangladesh,"Pandas, UI/UX",38.41,0.2,126,0.796,4.15,1.29,0.631,0.809,1
+928,freelancer_928,India,"Node.js, Seaborn",12.6,1.72,77,0.691,4.48,1.09,0.634,0.813,1
+929,freelancer_929,UK,"Python, PHP, Azure",28.77,1.29,27,0.744,4.71,0.02,0.656,0.878,1
+930,freelancer_930,Philippines,"Graphic Design, Mobile, Pandas",16.18,2.77,54,0.761,3.79,1.07,0.496,0.762,0
+931,freelancer_931,USA,"WordPress, Pandas, Node.js",32.96,3.13,77,0.949,4.3,0.51,0.711,0.895,1
+932,freelancer_932,Ukraine,"UI/UX, Azure, AWS",25.53,7.65,120,0.409,3.54,1.8,0.264,0.597,0
+933,freelancer_933,USA,"WordPress, React, Graphic Design",29.02,0.38,13,0.901,4.21,0.7,0.689,0.865,1
+934,freelancer_934,India,"Django, Graphic Design, React",17.57,14.54,194,0.545,4.66,0.14,0.396,0.8,0
+935,freelancer_935,Bangladesh,"PHP, Django",26.49,2.83,105,0.741,4.1,1.24,0.554,0.785,1
+936,freelancer_936,Bangladesh,"Node.js, iOS, HTML/CSS, Machine Learning",30.8,5.16,144,0.637,4.05,1.42,0.538,0.74,0
+937,freelancer_937,Philippines,"Seaborn, Graphic Design, DevOps",30.88,5.31,19,0.793,4.71,2.12,0.657,0.853,1
+938,freelancer_938,Philippines,"Python, SQL, Graphic Design, AWS",8.04,12.46,101,0.645,3.3,0.8,0.366,0.673,0
+939,freelancer_939,Pakistan,"Machine Learning, NumPy",9.74,2.45,89,0.864,4.72,0.78,0.834,0.906,1
+940,freelancer_940,Ukraine,"UI/UX, PHP, WordPress",26.67,1.29,86,0.657,5.0,2.58,0.656,0.828,1
+941,freelancer_941,Ukraine,"Mobile, Node.js, PowerBI",19.02,5.31,66,0.76,3.52,1.31,0.516,0.727,0
+942,freelancer_942,India,"Pandas, WordPress, PHP, iOS",20.95,2.54,88,0.81,4.55,0.6,0.731,0.872,1
+943,freelancer_943,USA,"WordPress, NumPy, Seaborn, Node.js",14.42,0.2,161,0.651,3.29,0.91,0.423,0.672,0
+944,freelancer_944,Pakistan,"Python, PowerBI, UI/UX",5.1,5.32,184,0.817,4.57,1.47,0.723,0.859,1
+945,freelancer_945,Bangladesh,"Node.js, Data Science, Android",6.2,2.22,155,0.489,3.57,2.26,0.343,0.619,0
+946,freelancer_946,Pakistan,"Pandas, PowerBI, Flask",16.25,3.65,37,0.537,3.65,2.81,0.348,0.633,0
+947,freelancer_947,USA,"NumPy, Seaborn",16.65,0.8,122,0.518,3.94,0.12,0.313,0.712,0
+948,freelancer_948,Bangladesh,"WordPress, PHP",22.83,0.2,186,0.834,5.0,1.06,0.717,0.921,1
+949,freelancer_949,Philippines,"Python, WordPress, Matplotlib",14.35,2.44,31,0.523,4.61,2.65,0.461,0.737,1
+950,freelancer_950,UK,"UI/UX, Python",12.72,0.25,116,0.564,4.78,1.61,0.529,0.791,1
+951,freelancer_951,UK,"Seaborn, Data Science, Django",30.12,0.71,58,0.665,4.77,2.49,0.699,0.808,1
+952,freelancer_952,Philippines,"AWS, Node.js",22.86,0.22,107,0.874,4.49,0.45,0.662,0.891,1
+953,freelancer_953,India,"Django, Seaborn, WordPress",8.61,0.49,183,0.643,4.63,1.42,0.485,0.806,0
+954,freelancer_954,Pakistan,"Matplotlib, Android, Mobile",21.29,0.2,21,0.769,4.2,1.23,0.574,0.807,0
+955,freelancer_955,Bangladesh,"Graphic Design, Django, Data Science, UI/UX",18.2,0.2,73,0.3,3.72,2.2,0.17,0.57,0
+956,freelancer_956,Philippines,"WordPress, Android",22.9,0.98,85,0.61,3.52,0.04,0.403,0.7,1
+957,freelancer_957,Ukraine,"Pandas, Django, HTML/CSS, AWS",5.0,1.2,65,0.683,4.11,0.69,0.537,0.777,1
+958,freelancer_958,Philippines,"AWS, SQL",33.81,0.9,173,0.78,4.13,0.89,0.692,0.81,1
+959,freelancer_959,India,"DevOps, WordPress, PHP",40.22,2.95,70,0.633,4.87,1.37,0.662,0.83,1
+960,freelancer_960,Pakistan,"Android, Matplotlib",34.5,1.24,169,0.788,3.2,1.02,0.554,0.708,0
+961,freelancer_961,Philippines,"iOS, Azure, HTML/CSS",11.54,0.49,129,0.828,4.34,0.5,0.652,0.857,1
+962,freelancer_962,Ukraine,"Flask, Python",26.37,2.03,98,0.889,4.95,0.58,0.801,0.944,1
+963,freelancer_963,USA,"NumPy, AWS",19.26,2.52,79,0.906,5.0,2.63,0.805,0.915,1
+964,freelancer_964,Ukraine,"iOS, WordPress, Flask, PHP",28.53,1.9,126,0.505,3.57,0.95,0.337,0.65,0
+965,freelancer_965,Philippines,"PHP, Mobile, Azure",24.92,2.71,32,0.739,3.62,1.67,0.528,0.723,0
+966,freelancer_966,Bangladesh,"Mobile, DevOps, Seaborn",9.1,1.67,175,0.825,4.24,0.93,0.667,0.836,1
+967,freelancer_967,Ukraine,"Pandas, Matplotlib",27.51,4.37,198,0.806,3.7,1.64,0.548,0.756,0
+968,freelancer_968,Pakistan,"Matplotlib, Data Science",25.88,0.82,21,0.616,4.5,1.14,0.6,0.788,0
+969,freelancer_969,Ukraine,"DevOps, Machine Learning",26.29,1.13,75,0.453,4.26,0.67,0.407,0.714,0
+970,freelancer_970,Bangladesh,"UI/UX, Machine Learning, AWS",28.78,1.33,89,0.42,4.08,2.25,0.343,0.651,0
+971,freelancer_971,Ukraine,"Pandas, Mobile, NumPy",34.02,6.59,9,0.601,4.38,0.47,0.523,0.783,1
+972,freelancer_972,Pakistan,"SQL, AWS, NumPy",13.78,2.8,33,0.835,4.29,0.97,0.73,0.845,1
+973,freelancer_973,USA,"Android, PHP, PowerBI",14.27,1.12,98,0.728,4.64,0.21,0.554,0.861,1
+974,freelancer_974,Bangladesh,"Data Science, Flask, JavaScript",18.75,9.81,157,0.467,3.32,1.79,0.326,0.593,0
+975,freelancer_975,UK,"Mobile, React",24.93,0.2,144,0.824,2.97,0.76,0.373,0.7,1
+976,freelancer_976,Philippines,"Android, WordPress, Seaborn, iOS",20.18,1.78,79,0.745,4.96,0.45,0.742,0.897,1
+977,freelancer_977,USA,"Django, WordPress",28.85,3.81,144,0.922,4.6,1.63,0.731,0.896,1
+978,freelancer_978,Pakistan,"Graphic Design, NumPy, WordPress",25.86,1.13,113,0.921,3.96,1.54,0.62,0.827,1
+979,freelancer_979,Bangladesh,"Graphic Design, SQL, HTML/CSS",10.31,1.61,108,0.731,3.7,0.45,0.476,0.754,1
+980,freelancer_980,Philippines,"PowerBI, SQL, Graphic Design",28.64,2.17,127,0.791,4.57,1.5,0.729,0.85,1
+981,freelancer_981,USA,"Android, Graphic Design",10.72,4.25,49,0.853,4.75,0.13,0.779,0.918,1
+982,freelancer_982,Pakistan,"Pandas, Matplotlib, Azure",19.97,1.23,184,0.748,4.86,1.44,0.665,0.868,1
+983,freelancer_983,Ukraine,"Python, iOS, PHP",16.56,6.55,62,0.377,4.8,0.95,0.37,0.741,1
+984,freelancer_984,UK,"WordPress, Data Science",12.48,0.98,38,0.716,4.1,2.15,0.576,0.758,1
+985,freelancer_985,Ukraine,"React, Azure",18.6,4.43,26,0.569,4.38,1.86,0.486,0.744,1
+986,freelancer_986,UK,"NumPy, Pandas, Machine Learning",19.67,1.78,62,0.947,4.17,2.14,0.795,0.847,1
+987,freelancer_987,Pakistan,"DevOps, Seaborn, HTML/CSS",13.94,1.58,192,0.86,4.38,0.82,0.732,0.866,1
+988,freelancer_988,UK,"JavaScript, iOS, Matplotlib",29.44,7.89,123,0.839,4.99,1.46,0.864,0.913,1
+989,freelancer_989,USA,"iOS, PowerBI, React, SQL",22.01,1.8,178,0.643,3.69,2.58,0.448,0.679,0
+990,freelancer_990,Philippines,"iOS, NumPy",12.41,0.2,172,0.519,4.08,0.86,0.375,0.713,0
+991,freelancer_991,Ukraine,"Data Science, DevOps",16.86,1.14,125,0.8,4.12,0.97,0.614,0.814,1
+992,freelancer_992,UK,"Node.js, WordPress",21.64,0.38,138,0.758,5.0,2.42,0.718,0.867,1
+993,freelancer_993,Philippines,"Mobile, HTML/CSS",34.37,2.61,23,0.782,4.4,2.06,0.697,0.816,1
+994,freelancer_994,India,"SQL, PowerBI, Python, React",19.76,3.24,160,0.813,3.71,0.69,0.568,0.779,1
+995,freelancer_995,UK,"iOS, Pandas",32.88,6.66,149,0.87,4.22,0.46,0.584,0.86,1
+996,freelancer_996,India,"UI/UX, React, Node.js",23.47,3.01,192,0.808,4.27,3.34,0.579,0.786,1
+997,freelancer_997,Philippines,"UI/UX, Android",23.62,2.79,175,0.87,4.67,0.1,0.697,0.916,1
+998,freelancer_998,Bangladesh,"Seaborn, PowerBI, NumPy",21.4,0.2,69,0.57,4.32,1.55,0.452,0.744,0
+999,freelancer_999,Philippines,"Python, DevOps",14.17,2.89,131,0.839,5.0,1.83,0.759,0.907,1
+1000,freelancer_1000,USA,"iOS, AWS, Flask",13.03,3.99,62,0.446,4.04,1.29,0.34,0.675,0
